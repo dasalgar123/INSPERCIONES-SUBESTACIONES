@@ -1,0 +1,2757 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="72dp"
+        tools:ignore="MissingConstraints">
+
+    <LinearLayout
+        android:id="@+id/contenedorFormulario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:gravity="center"
+            android:text="PLANILLA DE REGISTRO SUBESTACIÓN LA CULEBRA"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Número de OT"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editNumeroOT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Número de OT"
+            android:inputType="number"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Fecha"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Fecha"
+            android:inputType="date"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Hora"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editHora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Hora"
+            android:inputType="time"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Ejecutó"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editEjecuto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Ejecutó"
+            android:inputType="text"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acontiniacion seleccione una de las opciones √ (Buen estado y/o normal), X (Para revisar), P (Pendiente), U (Urgente), N.A(No aplica)"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:textAllCaps="true"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="NIVEL 34.5KV"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:id="@+id/tablaReconectadorEntrada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="RECONECTADOR DE ENTRADA"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="34.5 KV RC3-05"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico tanque"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoTanque"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoGabinete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Breakers"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerBreakers"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Display"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerDisplay"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Aseo del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerAseoGabinete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Op. remota"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerOpRemota"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de AC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaAC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de DC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaDC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="No. maniobras"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/editTextNoManiobras"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:hint=""
+                    android:textColor="#000000" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TableLayout
+            android:id="@+id/tablaTransformadoresTension"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="TRANSFORMADORES DE TENSIÓN"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="34.5 KV"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico equipo"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoEquipoTT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de entrada"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesEntradaTT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexionado de salida"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionadoSalidaTT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conductores puesta a tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConductoresTierraTT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesPuestaTierraTT"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TableLayout
+            android:id="@+id/tablaTransformadoresCorriente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1">
+
+            <TableRow>
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="TRANSFORMADORES DE CORRIENTE"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="TENSIÓN 34.5 KV"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico equipo"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoEquipoTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de entrada"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesEntradaTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexionado de salida"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionadoSalidaTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conductores puesta a tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConductoresTierraTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesPuestaTierraTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TRANSFORMADOR"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:padding="8dp"
+                android:gravity="center"
+                android:textColor="#000000"/> <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="34.5/13.8 KV; 15/18 MVA;\nSIEMENS"
+            android:padding="8dp"
+            android:gravity="center"
+            android:textColor="#000000"/> <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cont. Descargas"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:gravity="center"
+            android:textColor="#000000"/> <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="FASES"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:gravity="center"
+                android:textColor="#000000"/> <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:orientation="horizontal"> <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Alta"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:gravity="center"
+            android:textColor="#000000"/>
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Baja"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:gravity="center"
+                android:textColor="#000000"/>
+        </LinearLayout>
+        </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="FASE R"
+                    android:padding="8dp"
+                    android:textColor="#000000"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_r_alta"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_r_baja"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="FASE S"
+                    android:padding="8dp"
+                    android:textColor="#000000"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_s_alta"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_s_baja"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="FASE T"
+                    android:padding="8dp"
+                    android:textColor="#000000"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_t_alta"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+
+                <EditText
+                    android:id="@+id/edit_fase_t_baja"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:inputType="text"/>
+            </LinearLayout>
+
+            <TableLayout
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1"
+                android:padding="16dp">
+
+                <!-- Encabezado Temperaturas -->
+                <TableRow>
+                    <TextView
+                        android:text="TEMPERATURAS"
+                        android:layout_span="2"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:padding="8dp"/>
+                </TableRow>
+
+                <!-- Fila Aceite / Devanado -->
+                <TableRow>
+                    <TextView
+                        android:text="ACEITE"
+                        android:textColor="#000000"
+                        android:padding="8dp"/>
+                    <EditText
+                        android:id="@+id/editTextAceite"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#000000"
+                        android:inputType="text"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:text="DEVANADO"
+                        android:textColor="#000000"
+                        android:padding="8dp"/>
+                    <EditText
+                        android:id="@+id/editTextDevanado"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#000000"
+                        android:inputType="text"/>
+                </TableRow>
+
+                <!-- Fila Silica Gel / Posición Conmutador -->
+                <TableRow>
+                    <TextView
+                        android:text="SILICA GEL"
+                        android:textColor="#000000"
+                        android:padding="8dp"/>
+                    <Spinner
+                        android:id="@+id/spinnerSilicaGel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView
+                        android:text="POSICIÓN CONMUTADOR"
+                        android:textColor="#000000"
+                        android:padding="8dp"/>
+                    <EditText
+                        android:id="@+id/editTextPosicionConmutador"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#000000"
+                        android:inputType="text"/>
+                </TableRow>
+
+            </TableLayout>
+
+        </LinearLayout>
+
+        <TableLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2,3,4" android:background="#FFFFFF"
+            android:padding="8dp"> <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#CCCCCC"> <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:text="Cuba"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"/> <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:text="20°C"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="25°C"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="80°C"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="" /> </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#F0F0F0"> <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroupTemperaturaCuba"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_span="3" android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:layout_weight="3">
+
+                    <RadioButton
+                        android:id="@+id/radioCuba20"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                    <RadioButton
+                        android:id="@+id/radioCuba25"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                    <RadioButton
+                        android:id="@+id/radioCuba80"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="" />
+
+            </TableRow>
+
+        </TableLayout>
+
+        <TableLayout
+            xmlns:android="http://schemas.android.com/apk/res/android"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2,3,4" android:background="#FFFFFF"
+            android:padding="8dp"> <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#CCCCCC"> <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:text="OLTC"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"/> <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:text="20°C"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="25°C"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="80°C"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="" /> </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#F0F0F0"> <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroupTemperaturaOLTC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_span="3" android:orientation="horizontal"
+                    android:gravity="center_horizontal"
+                    android:layout_weight="3">
+
+                    <RadioButton
+                        android:id="@+id/radioOLTC20"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                    <RadioButton
+                        android:id="@+id/radioOLTC25"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                    <RadioButton
+                        android:id="@+id/radioOLTC80"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text=""
+                        android:gravity="center"/>
+
+                </RadioGroup>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="" />
+
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones2"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="NIVEL 13.8KV"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TableLayout
+            android:id="@+id/tablaTransformadorCorriente13_8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="TRANSFORMADORES DE CORRIENTE"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="13.8 KV"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico equipo"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoEquipoTC13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de entrada"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesEntradaTC13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de salida"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionadoSalidaTC13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conductores puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConductoresTierraTC13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesPuestaTierraTC13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TableLayout
+            android:id="@+id/tablaTransformadorTension13_8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="TRANSFORMADORES DE TENSIÓN"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="13.8 KV"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico equipo"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoEquipoTT13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de entrada"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesEntradaTT13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de salida"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionadoSalidaTT13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conductores puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConductoresTierraTT13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Conexiones de puesta tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConexionesPuestaTierraTT13_8"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones3"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaReconectadorCampoAlicia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="RECONECTADOR 13.8 KV RC2-06 CIRCUITO"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+         </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="CAMPO ALICIA"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico tanque"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoTanque2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoGabinete2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Breakers"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerBreakers2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Display"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerDisplay2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Aseo del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerAseoGabinete2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Op. remota"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerOpRemota2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de AC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaAC2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de DC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaDC2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="No. maniobras"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/editTextNoManiobras2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:hint=""
+                    android:textColor="#000000" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones4"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaReconectadorCirvuitolaY"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+            <TextView
+                android:layout_span="2"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="RECONECTADOR 13.8 KV RC2-07"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_span="2"
+                    android:gravity="center"
+                    android:padding="4dp"
+                    android:text="CIRCUITO LA Y"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ELEMENTO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="ESTADO"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico tanque"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoTanque3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado físico del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstadoFisicoGabinete3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Breakers"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerBreakers3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Display"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerDisplay3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Aseo del gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerAseoGabinete3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Op. remota"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerOpRemota3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de AC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaAC3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Prueba de DC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPruebaDC3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="No. maniobras"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/editTextNoManiobras3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:hint=""
+                    android:textColor="#000000" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones5"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaModuloComunicaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            xmlns:android="http://schemas.android.com/apk/res/android">
+
+            <TableRow>
+                <TextView
+                    android:layout_span="3"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="MÓDULO DE COMUNICACIONES"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text=""
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:text="Óptimo"
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:text="Regular"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Iluminación"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioIluminacionOptimo" />
+                    <RadioButton android:id="@+id/radioIluminacionRegular" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Aseo"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioAseoOptimo" />
+                    <RadioButton android:id="@+id/radioAseoRegular" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text=""
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:text="Óptimo"
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:text="Anormal"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Estado de los equipos"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioEstadoEquiposOptimo" />
+                    <RadioButton android:id="@+id/radioEstadoEquiposAnormal" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Regulador"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioReguladorOptimo" />
+                    <RadioButton android:id="@+id/radioReguladorAnormal" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Breakers de baja tensión"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioBreakersBajaTensionOptimo" />
+                    <RadioButton android:id="@+id/radioBreakersBajaTensionAnormal" />
+                </RadioGroup>
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones6"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaGabineteCalidadPotencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            xmlns:android="http://schemas.android.com/apk/res/android">
+
+            <TableRow>
+                <TextView
+                    android:layout_span="3"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="GABINETE CALIDAD DE LA POTENCIA"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text=""
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:text="Óptimo"
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:text="Regular"
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Aseo"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioAseoOptimoCalidadPotencia" />
+                    <RadioButton android:id="@+id/radioAseoRegularCalidadPotencia" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Iluminación"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioIluminacionOptimoCalidadPotencia" />
+                    <RadioButton android:id="@+id/radioIluminacionRegularCalidadPotencia" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Leds operación"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioLedsOperacionOptimoCalidadPotencia" />
+                    <RadioButton android:id="@+id/radioLedsOperacionRegularCalidadPotencia" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Conexiones"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioConexionesOptimoCalidadPotencia" />
+                    <RadioButton android:id="@+id/radioConexionesRegularCalidadPotencia" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Estado Gabinete"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioEstadoGabineteOptimoCalidadPotencia" />
+                    <RadioButton android:id="@+id/radioEstadoGabineteRegularCalidadPotencia" />
+                </RadioGroup>
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones7"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaInstalacionesGenerales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            xmlns:android="http://schemas.android.com/apk/res/android">
+
+            <TableRow>
+                <TextView
+                    android:layout_span="3"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="INSTALACIONES GENERALES"
+                    android:textColor="#000000"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text=""
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:text="Óptimo"
+                    android:textSize="14sp" />
+                <TextView
+                    android:gravity="center"
+                    android:textColor="#000000"
+                    android:padding="8dp"
+                    android:text="Mal Est."
+                    android:textSize="14sp" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Iluminación"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioIluminacionOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioIluminacionMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Aseo"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioAseoOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioAseoMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Maleza"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioMalezaOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioMalezaMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Encerramiento"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioEncerramientoOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioEncerramientoMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Luminarias"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioLuminariasOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioLuminariasMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Tapas Cárcamos"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioTapasCarcamosOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioTapasCarcamosMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Ahuyentador avifauna"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioAhuyentadorAvifaunaOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioAhuyentadorAvifaunaMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Extintores"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioExtintoresOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioExtintoresMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Estado bases"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioEstadoBasesOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioEstadoBasesMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Motobomba"
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioMotobombaOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioMotobombaMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Trafo. Serv. Aux."
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioTrafoServAuxOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioTrafoServAuxMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Voltaje Serv. Aux."
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioVoltajeServAuxOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioVoltajeServAuxMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    android:text="Corriente Serv. Aux."
+                    android:padding="8dp"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+                <RadioGroup
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="2"
+                    android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioCorrienteServAuxOptimoInstalaciones" />
+                    <RadioButton android:id="@+id/radioCorrienteServAuxMalEstadoInstalaciones" />
+                </RadioGroup>
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones8"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TableLayout
+            android:id="@+id/tablaReconectadorEntrada2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1"> <TableRow>
+
+        <TextView
+            android:layout_span="2"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="SISTEMA FOTO-VOCANICO"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </TableRow>
+
+        <TableRow>
+
+            <TextView
+                android:layout_weight="1"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="ELEMENTO"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_weight="1"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="ESTADO"
+                android:textColor="#000000"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="Estado De Inversores"
+                android:textColor="#000000"
+                android:textSize="14sp" />
+
+            <Spinner
+                android:id="@+id/spinnerEstadoinversores"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center" />
+        </TableRow>
+
+        <TableRow>
+
+            <TextView
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="Braker´s DC"
+                android:textColor="#000000"
+                android:textSize="14sp" />
+
+            <Spinner
+                android:id="@+id/spinnerBrakerDC"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center" />
+        </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Braker´s AC"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerBrakerAC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Led´De Operaciones"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerLedsOperaciones"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Limpieza Gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerLimpiezaGabinete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Sist. Tierra"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerSisyt_tierra"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Paneles Solares"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPaneles_solares"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Estado Estructura"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstado_Estructura"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Baterias De Respaldo"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerBaterias_respaldo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Rdtado Gabinete"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerEstado_Gabinete"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Voltaje Baterias"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerVoltaje_Baterias"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+            <TableRow>
+
+                <TextView
+                    android:layout_weight="1"
+                    android:padding="8dp"
+                    android:text="Voltaje Paneles"
+                    android:textColor="#000000"
+                    android:textSize="14sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerVoltaje_Paneles"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones9"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="OBSERVACIONES GENERALES Y/O LOCATIVAS"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editObservaciones10"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:gravity="top|start"
+            android:hint="Escriba sus observaciones aquí..."
+            android:inputType="textMultiLine"
+            android:minLines="5"
+            android:scrollbars="vertical"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Revisado por"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editRevisado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Revidado por"
+            android:textColor="#000000" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Cargo"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/editCargo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:hint="Cargo"
+            android:textColor="#000000" />
+
+        <Button
+
+            android:id="@+id/btnFirmar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:text="FIRMAR"
+            android:textColor="#FFFFFF" />
+
+        <ImageView
+            android:id="@+id/imageViewFirma"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="16dp"
+            android:background="#CCCCCC" />
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:text="GUARDAR"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

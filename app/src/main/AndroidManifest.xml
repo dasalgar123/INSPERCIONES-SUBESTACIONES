@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos básicos -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Permiso para almacenamiento en Android 11+ -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <!-- Permisos para cámara y multimedia -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Permisos de ubicación -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+
+    <!-- Permisos para telefonía -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+
+    <!-- Permisos para contactos -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.WRITE_CONTACTS" />
+
+    <!-- Permisos para mensajería -->
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+
+    <!-- Permisos para calendario -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+
+    <!-- Permisos del sistema -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!-- Permisos para sensores -->
+    <uses-permission android:name="android.permission.BODY_SENSORS" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- Permisos avanzados -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <application
+        android:requestLegacyExternalStorage="true"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Registro inspección Subestaciones"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Version21"
+        tools:targetApi="31">
+
+        <!-- Actividad principal -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Actividades de la aplicación -->
+        <activity android:name=".RegistrarseActivity"
+            android:exported="true" />
+        <activity android:name=".SubestacionesActivity"
+            android:exported="true" />
+        <activity android:name=".BelenActivity"
+            android:exported="true" />
+        <activity android:name=".PermisosActivity"
+            android:exported="true" />
+        <activity android:name=".InformacionActivity"
+            android:exported="true" />
+        <activity android:name=".EditarInformacionActivity"
+            android:exported="true" />
+        <activity android:name=".CambiocontrasenaActivity"
+            android:exported="true" />
+        <activity android:name=".ActividadRecienteActivity"
+            android:exported="true" />
+        <activity android:name=".AbregoActivity"
+            android:exported="true" />
+        <activity android:name=".AguachicaActivity"
+            android:exported="true" />
+        <activity android:name=".AtalayaActivity"
+            android:exported="true" />
+        <activity android:name=".AyacuchoActivity"
+            android:exported="true" />
+        <activity android:name=".ButuramaActivity"
+            android:exported="true" />
+        <activity android:name=".CachiraActivity"
+            android:exported="true" />
+        <activity android:name=".CampoDosActivity"
+            android:exported="true" />
+        <activity android:name=".CanoIndioActivity"
+            android:exported="true" />
+        <activity android:name=".ConvencionActivity"
+            android:exported="true" />
+        <activity android:name=".CornejoActivity"
+            android:exported="true" />
+        <activity android:name=".CulebraActivity"
+            android:exported="true" />
+        <activity android:name=".ElSamanActivity"
+            android:exported="true" />
+        <activity android:name=".ElTarraActivity"
+            android:exported="true" />
+        <activity android:name=".ElZuliaActivity"
+            android:exported="true" />
+        <activity android:name=".EscobalActivity"
+            android:exported="true" />
+        <activity android:name=".GamarraActivity"
+            android:exported="true" />
+        <activity android:name=".GuaduasActivity"
+            android:exported="true" />
+        <activity android:name=".InsulaActivity"
+            android:exported="true" />
+        <activity android:name=".LaGabarraActivity"
+            android:exported="true" />
+        <activity android:name=".LaMataActivity"
+            android:exported="true" />
+        <activity android:name=".LaMielActivity"
+            android:exported="true" />
+        <activity android:name=".LosAlpesActivity"
+            android:exported="true" />
+        <activity android:name=".LosMangosActivity"
+            android:exported="true" />
+        <activity android:name=".LosPatiosActivity"
+            android:exported="true" />
+        <activity android:name=".MontecitosActivity"
+            android:exported="true" />
+        <activity android:name=".NuevoGramaloteActivity"
+            android:exported="true" />
+        <activity android:name=".OcanaActivity"
+            android:exported="true" />
+        <activity android:name=".OruActivity"
+            android:exported="true" />
+        <activity android:name=".PalermoActivity"
+            android:exported="true" />
+        <activity android:name=".PamplonaActivity"
+            android:exported="true" />
+        <activity android:name=".PelayaActivity"
+            android:exported="true" />
+        <activity android:name=".PlantaTibuActivity"
+            android:exported="true" />
+        <activity android:name=".PlantaZuliaActivity"
+            android:exported="true" />
+        <activity android:name=".SalazarActivity"
+            android:exported="true" />
+        <activity android:name=".SanAntonioActivity"
+            android:exported="true" />
+        <activity android:name=".SanMateoActivity"
+            android:exported="true" />
+        <activity android:name=".SanPabloActivity"
+            android:exported="true" />
+        <activity android:name=".SanRoqueActivity"
+            android:exported="true" />
+        <activity android:name=".SardinataActivity"
+            android:exported="true" />
+        <activity android:name=".SevillaActivity"
+            android:exported="true" />
+        <activity android:name=".SocuavoActivity"
+            android:exported="true" />
+        <activity android:name=".UsuariosActivity"
+            android:exported="true" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

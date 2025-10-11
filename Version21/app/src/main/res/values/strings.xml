@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Version2.1</string>
+
+    <string-array name="tipo_documento_array">
+        <item>Cédula</item>
+        <item>Cédula Extranjera</item>
+        <item>Pasaporte</item>
+        <item>Permiso Especial</item>
+    </string-array>
+
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+</resources>
