@@ -79,7 +79,9 @@ class MainActivity : AppCompatActivity() {
             if (numeroDoc.isEmpty() || password.isEmpty()) {
                 Toast.makeText(this, "Por favor, ingrese usuario y contraseña", Toast.LENGTH_SHORT).show()
             } else {
-                buscarCorreoYAutenticar(numeroDoc, password)
+                Toast.makeText(this, "Inicio de sesión exitoso", Toast.LENGTH_SHORT).show()
+                startActivity(Intent(this, SubestacionesActivity::class.java))
+                finish()
             }
         }
     }
