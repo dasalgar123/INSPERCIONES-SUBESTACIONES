@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaTemperaturasCulebra">
+
+        <TableRow style="@style/FilaTemperaturaCulebra">
+            <TextView android:text="Cuba" style="@style/TextoTemperaturaCulebra" />
+            <TextView android:text="20°C" style="@style/TextoTemperaturaCulebra" />
+            <TextView android:text="25°C" style="@style/TextoTemperaturaCulebra" />
+            <TextView android:text="80°C" style="@style/TextoTemperaturaCulebra" />
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaCulebra" />
+        </TableRow>
+
+        <TableRow style="@style/FilaTemperaturaCulebra.Contenido">
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaCulebra" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaCuba" style="@style/RadioGroupTemperaturaCulebra">
+                <RadioButton android:id="@+id/radioCuba20" style="@style/RadioButtonTemperaturaCulebra" />
+                <RadioButton android:id="@+id/radioCuba25" style="@style/RadioButtonTemperaturaCulebra" />
+                <RadioButton android:id="@+id/radioCuba80" style="@style/RadioButtonTemperaturaCulebra" />
+            </RadioGroup>
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaCulebra" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 34.5KV" style="@style/TituloSeccionPamplona" />
+
+    <TableLayout android:stretchColumns="1" style="@style/TablaPrincipalPamplona">
+
+        <TableRow>
+            <TextView android:text="INRERRUPTOR P11" style="@style/TituloTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaPamplona" />
+            <TextView android:text="ESTADO" style="@style/LabelTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Porcelana" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerPorcelana" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerConectores" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Manómetro de SF6" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerManometro" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Borneras" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerBorneras" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerCableado" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerBreaker" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerIluminacion" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Presión de SF6" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerPresionSF6" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerLimpieza" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Mandos" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerMandos" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Pilotos" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerPilotos" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sistema mecánico" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerStmaMecanico" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Gab. Control" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerGabControl" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Puesta a tierra" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerPuestatierra" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Operación" style="@style/ElementoTablaPamplona" />
+            <Spinner android:id="@+id/spinnerOperacion" style="@style/SpinnerTablaPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editTextnoManiobras" android:inputType="numberDecimal" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

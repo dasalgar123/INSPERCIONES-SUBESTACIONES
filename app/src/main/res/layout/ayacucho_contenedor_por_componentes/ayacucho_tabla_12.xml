@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1,2,3" android:padding="16dp" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="TRAFOS DE \nTENSION" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="TU B5(R)" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="TU B5(S)" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="TU B5(T)" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerConectoresB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerConectoresB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerConectoresB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Porcelana" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPorcelanaB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerPorcelanaB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerPorcelanaB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="C. agrup." style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerCajaB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerCajaB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerCajaB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerLimpiezaB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerLimpiezaB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerLimpiezaB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerCableadoB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerCableadoB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerCableadoB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="P. a tierra" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPTierraB5R" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerPTierraB5S" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <Spinner android:id="@+id/spinnerPTierraB5T" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones11" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

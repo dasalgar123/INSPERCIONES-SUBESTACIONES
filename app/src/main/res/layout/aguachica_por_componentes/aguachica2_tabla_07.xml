@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:stretchColumns="1,2" style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow>
+            <TextView android:text="CUARTO BANCO DE BATERÍA" android:layout_span="3" android:gravity="center" android:textSize="18sp" style="@style/TituloSeccionAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="DETALLE" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Óptimo" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbIluminacionOptimoBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbIluminacionRegularBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbAseoOptimoBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbAseoRegularBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaHorizontalAguachica" />
+            <TextView android:text="Normal" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Bajo" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Nivel de agua" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbAguaNormalBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbAguaBajoBanco" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaHorizontalAguachica" />
+            <TextView android:text="Sí" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="No" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sulfato bornes" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbSulfatoSi" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbSulfatoNo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cargador de Batería" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbCargadorSi" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbCargadorNo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Voltaje cargador" style="@style/TextoTablaHorizontalAguachica" />
+            <EditText android:id="@+id/editVoltajeCargador" android:hint="Valor" android:inputType="numberDecimal" style="@style/CampoTablaHorizontalAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Extractor" style="@style/TextoTablaHorizontalAguachica" />
+            <EditText android:id="@+id/editExtractor" android:hint="Extractor" style="@style/CampoTablaHorizontalAguachica" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones17" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

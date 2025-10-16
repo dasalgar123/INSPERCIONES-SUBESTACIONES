@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="1,2,3,4,5,6" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="TRANSFORMADOR" android:textSize="14sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="TEMPERATURAS" android:layout_span="3" android:gravity="center" android:textSize="14sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="Color Silica Gel" android:layout_span="2" android:gravity="center" android:textSize="14sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="CONMUTADOR" android:layout_span="2" android:gravity="center" android:textSize="14sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="ACEITE" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="AT" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="BT" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="Trafo" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="Comm." android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="Posición" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="No. Man." android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="34.5/13.2 KV;\n14/18 MVA;ABB" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editAceiteAbb" android:hint="Aceite" android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editAtAbb" android:hint="AT" android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editBtAbb" android:hint="BT" android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editColorTrafoAbb" android:hint="Trafo" android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editColorCommAbb" android:hint="Comm." android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editPosicionAbb" android:hint="Posición" android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editNumManAbb" android:hint="N° Man." android:layout_width="80dp" style="@style/CampoTablaHorizontalAguachica" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView android:text="NIVEL DE ACEITE" style="@style/TituloSeccionAguachica" />
+
+    <TableLayout android:background="#FFFFFF" android:stretchColumns="1,2,3,4" style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow style="@style/TableRowNivelAguachica">
+            <TextView android:text="CUBA" style="@style/TextoNivelAguachica" />
+            <TextView android:text="20°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="25°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="80°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+            <RadioGroup style="@style/RadioGroupNivelAguachica">
+                <RadioButton android:id="@+id/radioNivel20_2" style="@style/RadioButtonNivelAguachica" />
+                <RadioButton android:id="@+id/radioNivel25_2" style="@style/RadioButtonNivelAguachica" />
+                <RadioButton android:id="@+id/radioNivel80_2" style="@style/RadioButtonNivelAguachica" />
+            </RadioGroup>
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout android:background="#FFFFFF" android:stretchColumns="1,2,3,4" style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow style="@style/TableRowNivelAguachica">
+            <TextView android:text="OLTC" style="@style/TextoNivelAguachica" />
+            <TextView android:text="20°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="25°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="80°C" style="@style/TextoNivelAguachica" />
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+            <RadioGroup style="@style/RadioGroupNivelAguachica">
+                <RadioButton android:id="@+id/radioOLTC20_2" style="@style/RadioButtonNivelAguachica" />
+                <RadioButton android:id="@+id/radioOLTC25_2" style="@style/RadioButtonNivelAguachica" />
+                <RadioButton android:id="@+id/radioOLTC80_2" style="@style/RadioButtonNivelAguachica" />
+            </RadioGroup>
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones8" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

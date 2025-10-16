@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaModuloControl" style="@style/TablaModuloSaman">
+
+        <TableRow>
+            <TextView android:text="MÓDULO DE CONTROL MEDIDA Y PROTECCIÓN" style="@style/TituloTablaModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupIluminacion" style="@style/RadioGroupModuloSaman">
+                <RadioButton android:id="@+id/radioIluminacionOptimo" android:text="" style="@style/RadioButtonModuloSaman" />
+                <RadioButton android:id="@+id/radioIluminacionRegular" android:text="" style="@style/RadioButtonModuloSaman.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupAseoModulo" style="@style/RadioGroupModuloSaman">
+                <RadioButton android:id="@+id/radioAseoModuloOptimo" android:text="" style="@style/RadioButtonModuloSaman" />
+                <RadioButton android:id="@+id/radioAseoModuloRegular" android:text="" style="@style/RadioButtonModuloSaman.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Anormal" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado de los equipos" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupEstadoEquipos" style="@style/RadioGroupModuloSaman">
+                <RadioButton android:id="@+id/radioEstadoEquiposOptimo" android:text="" style="@style/RadioButtonModuloSaman" />
+                <RadioButton android:id="@+id/radioEstadoEquiposAnormal" android:text="" style="@style/RadioButtonModuloSaman.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="UPS" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupUPS" style="@style/RadioGroupModuloSaman">
+                <RadioButton android:id="@+id/radioUPSOptimo" android:text="" style="@style/RadioButtonModuloSaman" />
+                <RadioButton android:id="@+id/radioUPSAnormal" android:text="" style="@style/RadioButtonModuloSaman.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers de baja tensión" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupBreakersBajaTension" style="@style/RadioGroupModuloSaman">
+                <RadioButton android:id="@+id/radioBreakersBajaTensionOptimo" android:text="" style="@style/RadioButtonModuloSaman" />
+                <RadioButton android:id="@+id/radioBreakersBajaTensionAnormal" android:text="" style="@style/RadioButtonModuloSaman.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesSaman" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesSaman" />
+
+</LinearLayout>
+

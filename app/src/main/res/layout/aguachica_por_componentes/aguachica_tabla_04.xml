@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="1,2,3,4,5,6" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="DETALLE" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="TRAFOS DE CORRIENTE" android:layout_span="3" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="TRAFOS DE TENSIÓN" android:layout_span="3" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="ESTADO" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="TI A1(R)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="TI A1(S)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="TI A1(T)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="TU A1(R)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="TU A1(S)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="TU A1(T)" android:gravity="center" style="@style/TextoTablaHorizontalAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Porcelana" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Caja agrup." style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="P. a tierra" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTIA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTIA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTIA1T" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTUA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTUA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraTUA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

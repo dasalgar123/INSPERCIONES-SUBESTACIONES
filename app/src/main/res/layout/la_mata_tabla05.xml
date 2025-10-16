@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO 5 --- TA CIRCUITO RECONECTADOR CC"
+            android:textStyle="bold"
+            android:gravity="center" />
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2,3">
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="ELEMENTO" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE A" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE B" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE C" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Estado físico equipo" />
+                <Spinner
+                    android:id="@+id/sp_k17_CcReconEstadoA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n17_CcReconEstadoB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_q17_CcReconEstadoC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Aisladores" />
+                <Spinner
+                    android:id="@+id/sp_k18_CcAisladoresA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n18_CcAisladoresB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_q18_CcAisladoresC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conectores" />
+                <Spinner
+                    android:id="@+id/sp_k19_CcReconConectoresA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n19_CcReconConectoresB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_q19_CcReconConectoresC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Enganche (Lam - Gat)" />
+                <Spinner
+                    android:id="@+id/sp_k20_CcReconeEngancheA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n20_CcReconEngancheB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_q20_CcReconEngancheC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conductor" />
+                <Spinner
+                    android:id="@+id/sp_k21_CcReconConductorA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n21_CcReconConductorB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_q21_CcReconConductorC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+        </TableLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

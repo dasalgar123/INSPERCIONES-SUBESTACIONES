@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Desde línea 2322 del original: Módulo de Comunicaciones, Gabinete Calidad de Potencia, Instalaciones Generales y Sistema Fotovoltaico -->
+    <!-- Esta sección contiene muchas tablas con RadioGroups que usan los estilos TablaModuloAtalaya, RadioGroupModuloAtalaya, RadioButtonModuloAtalaya -->
+    
+    <TextView android:text="MODULO DE COMUNICACIONES" style="@style/TituloSubseccionAtalaya" />
+    <include layout="@layout/atalaya.xml" />
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+    <TextView android:text="GABINETE CALIDAD DE LA POTENCIA" style="@style/TituloSubseccionAtalaya" />
+    <include layout="@layout/atalaya.xml" />
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones6" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+    <TextView android:text="INSTALACIONES GENERALES" style="@style/TituloSubseccionAtalaya" />
+    <include layout="@layout/atalaya.xml" />
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+    <TextView android:text="SISTEMA FOTO-VOLTAICO" style="@style/TituloSubseccionAtalaya" />
+    <include layout="@layout/atalaya.xml" />
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones8" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+</LinearLayout>
+

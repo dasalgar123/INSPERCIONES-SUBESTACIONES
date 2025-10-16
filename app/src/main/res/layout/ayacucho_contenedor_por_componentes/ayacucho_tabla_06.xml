@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="0,1" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="TRANSFORMADOR\n115 KV" android:gravity="start" android:textSize="16sp" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="115/34.5 KV;\n10/13 MVA;\nSIEMENS" android:gravity="start" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_conectores" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de alta" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bujes_alta" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de baja" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bujes_baja" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro del aceite" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_termometro_aceite" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro devanado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_termometro_devanado" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cable de potencia" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_cable_potencia" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Breaker" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_breaker" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bornera" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bornera" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_cableado" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_iluminacion" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_limpieza" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Mandos" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_mandos" style="@style/SpinnerAyacucho.Dropdown" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

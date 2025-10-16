@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalZulia">
+
+        <TableRow>
+            <TextView android:text="SISTEMA FOTO-VOLTAICO" android:layout_span="2" style="@style/TituloTablaZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Elemento" style="@style/LabelTablaZulia" />
+            <TextView android:text="Estado" style="@style/LabelTablaZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado de Inversores" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerEstadoInversoresFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker's de DC" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerBreakersDCFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker's de AC" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerBreakersACFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Led's de Operación" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerLedsOperacionFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza Gabinete" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerLimpiezaGabineteFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sist. Tierra" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerSistTierraFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Paneles Solares" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerPanelesSolaresFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado estructura" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerEstadoEstructuraFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Baterías de respaldo" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerBateriasRespaldoFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado gabinete" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerEstadoGabineteFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje baterías" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerVoltajeBateriasFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Paneles" style="@style/ElementoTablaZulia.Peso2" />
+            <Spinner android:id="@+id/spinnerVoltajePanelesFoto" style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesZulia" />
+
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesZulia" />
+
+</LinearLayout>
+

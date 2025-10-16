@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaTransformadorTension13_8" style="@style/TablaCulebra">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE TENSIÓN" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="13.8 KV" style="@style/SubtituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaCulebra" />
+            <TextView android:text="ESTADO" style="@style/EncabezadoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico equipo" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoTT13_8" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerConexionesEntradaTT13_8" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de salida" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerConexionadoSalidaTT13_8" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta tierra" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerConductoresTierraTT13_8" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta tierra" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraTT13_8" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesCulebra" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesCulebra" />
+
+</LinearLayout>
+

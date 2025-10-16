@@ -5,5 +5,7 @@
     <color name="white">#FFFFFFFF</color>
     <color name="verde">#43A047</color>
     <color name="verde_pastel">#81C784</color>
-    <color name="colorHint">#888888</color>
+    <color name="colorHint">#666666</color>
+    <color name="textColorPrimary">#212121</color>
+    <color name="textColorSecondary">#757575</color>
 </resources>

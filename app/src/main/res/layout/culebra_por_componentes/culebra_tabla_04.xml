@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <TextView android:text="TRANSFORMADOR" style="@style/TituloSeccionCulebra" />
+    
+    <TextView android:text="34.5/13.8 KV; 15/18 MVA;\nSIEMENS" style="@style/SubtituloTablaCulebra" />
+    
+    <TextView android:text="Cont. Descargas" style="@style/SubtituloTablaCulebra" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:text="FASES" style="@style/EncabezadoTablaCulebra" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:orientation="horizontal">
+            <TextView android:text="Alta" style="@style/EncabezadoTablaCulebra" />
+            <TextView android:text="Baja" style="@style/EncabezadoTablaCulebra" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:text="FASE R" style="@style/TextoTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_r_alta" android:inputType="text" style="@style/EditTextTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_r_baja" android:inputType="text" style="@style/EditTextTablaCulebra" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:text="FASE S" style="@style/TextoTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_s_alta" android:inputType="text" style="@style/EditTextTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_s_baja" android:inputType="text" style="@style/EditTextTablaCulebra" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:text="FASE T" style="@style/TextoTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_t_alta" android:inputType="text" style="@style/EditTextTablaCulebra" />
+        <EditText android:id="@+id/edit_fase_t_baja" android:inputType="text" style="@style/EditTextTablaCulebra" />
+    </LinearLayout>
+
+    <TableLayout style="@style/TablaCulebra">
+
+        <TableRow>
+            <TextView android:text="TEMPERATURAS" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ACEITE" style="@style/TextoTablaCulebra" />
+            <EditText android:id="@+id/editTextAceite" android:inputType="text" style="@style/CampoTextoCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="DEVANADO" style="@style/TextoTablaCulebra" />
+            <EditText android:id="@+id/editTextDevanado" android:inputType="text" style="@style/CampoTextoCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="SILICA GEL" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerSilicaGel" style="@style/CampoTextoCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="POSICIÓN CONMUTADOR" style="@style/TextoTablaCulebra" />
+            <EditText android:id="@+id/editTextPosicionConmutador" android:inputType="text" style="@style/CampoTextoCulebra" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

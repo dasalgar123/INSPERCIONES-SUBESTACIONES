@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaModuloComunicaciones" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="MÓDULO DE COMUNICACIONES" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaCulebra" />
+            <TextView android:text="Regular" style="@style/TextoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioIluminacionOptimo" />
+                <RadioButton android:id="@+id/radioIluminacionRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioAseoOptimo" />
+                <RadioButton android:id="@+id/radioAseoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaCulebra" />
+            <TextView android:text="Anormal" style="@style/TextoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado de los equipos" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioEstadoEquiposOptimo" />
+                <RadioButton android:id="@+id/radioEstadoEquiposAnormal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Regulador" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioReguladorOptimo" />
+                <RadioButton android:id="@+id/radioReguladorAnormal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers de baja tensión" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioBreakersBajaTensionOptimo" />
+                <RadioButton android:id="@+id/radioBreakersBajaTensionAnormal" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesCulebra" />
+    <EditText android:id="@+id/editObservaciones6" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesCulebra" />
+
+</LinearLayout>
+

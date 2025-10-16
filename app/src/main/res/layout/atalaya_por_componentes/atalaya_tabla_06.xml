@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaTransformador" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" style="@style/TituloSeccionAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="115/13.8KV; 20/22 MVA; ABB" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" android:textStyle="normal" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="Cont. Descargas" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="FASES" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <TextView android:text="Alta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <TextView android:text="Baja" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE R" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseR_alta" style="@style/SpinnerTablaAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseR_baja" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE S" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseS_alta" style="@style/SpinnerTablaAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseS_baja" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE T" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseT_alta" style="@style/SpinnerTablaAtalaya" />
+            <Spinner android:id="@+id/spinner_transformador_faseT_baja" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout android:id="@+id/tablaTemperaturas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="0,1">
+
+        <TableRow>
+            <TextView android:text="TEMPERATURAS" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" style="@style/TituloSeccionAtalaya" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="ACEITE" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <TextView android:text="DEVANADOS" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <EditText android:id="@+id/editText_temperaturas_aceite" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:inputType="text" android:gravity="center" android:textColor="#000000" android:hint="Ej. 60°C" />
+            <EditText android:id="@+id/editText_temperaturas_devanados" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:inputType="text" android:gravity="center" android:textColor="#000000" android:hint="Ej. 75°C" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout android:id="@+id/tablaSilicaGelConmutador" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="0,1">
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="SILICA GEL" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <TextView android:text="POSICION CONMUTADOR" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <Spinner android:id="@+id/spinner_silicaGel" style="@style/SpinnerTablaAtalaya" />
+            <EditText android:id="@+id/editText_posicionConmutador" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:inputType="text" android:gravity="center" android:textColor="#000000" android:hint="Ej: 2 o dos" />
+        </TableRow>
+
+        <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+        <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+    </TableLayout>
+
+    <TableLayout style="@style/TablaTemperaturasAtalaya">
+        <TableRow style="@style/FilaTemperaturaAtalaya">
+            <TextView android:text="Cuba" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="20" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="25" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="80" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="" />
+        </TableRow>
+
+        <TableRow style="@style/FilaTemperaturaAtalaya.Contenido">
+            <TextView android:text="" style="@style/TextoTemperaturaAtalaya" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaCuba" style="@style/RadioGroupTemperaturaAtalaya">
+                <RadioButton android:id="@+id/radioCuba20" style="@style/RadioButtonTemperaturaAtalaya" />
+                <RadioButton android:id="@+id/radioCuba25" style="@style/RadioButtonTemperaturaAtalaya" />
+                <RadioButton android:id="@+id/radioCuba80" style="@style/RadioButtonTemperaturaAtalaya" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/TextoTemperaturaAtalaya" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout style="@style/TablaTemperaturasAtalaya">
+        <TableRow style="@style/FilaTemperaturaAtalaya">
+            <TextView android:text="OLTC" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="20" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="25" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="80" style="@style/TextoTemperaturaAtalaya" />
+            <TextView android:text="" />
+        </TableRow>
+
+        <TableRow style="@style/FilaTemperaturaAtalaya.Contenido">
+            <TextView android:text="" style="@style/TextoTemperaturaAtalaya" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaOLTC" style="@style/RadioGroupTemperaturaAtalaya">
+                <RadioButton android:id="@+id/radioOLTC20" style="@style/RadioButtonTemperaturaAtalaya" />
+                <RadioButton android:id="@+id/radioOLTC25" style="@style/RadioButtonTemperaturaAtalaya" />
+                <RadioButton android:id="@+id/radioOLTC80" style="@style/RadioButtonTemperaturaAtalaya" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/TextoTemperaturaAtalaya" />
+        </TableRow>
+    </TableLayout>
+
+</LinearLayout>
+

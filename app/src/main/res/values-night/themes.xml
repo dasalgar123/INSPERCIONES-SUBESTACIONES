@@ -1,9 +1,0 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Version21" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/verde_pastel</item>
-        <item name="colorPrimaryVariant">@color/verde_pastel</item>
-        <item name="colorOnPrimary">@android:color/white</item>
-        <item name="colorButtonNormal">@color/verde_pastel</item>
-    </style>
-</resources>

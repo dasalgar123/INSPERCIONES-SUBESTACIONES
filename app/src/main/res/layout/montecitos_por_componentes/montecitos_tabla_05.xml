@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalMontecitos.Padding">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR 34.5/13.8 Kv" style="@style/TituloTablaMontecitos.Span2" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Elemento" android:layout_weight="1" android:gravity="center" android:paddingBottom="4dp" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:text="Estado" android:layout_weight="1" android:gravity="center" android:paddingBottom="4dp" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores primarios" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerConductoresPrimarios" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerConectores" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Bujes primarios" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerBujesPrimarios" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Bujes secundarios" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerBujesSecundarios" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Silica gel" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerSilicaGel" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Termómetro del aceite" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTermoAceite" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Termómetro devanado" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTermoDevanado" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conduct. secundarios" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerConductoresSecundarios" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Gabinete de control" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerGabinete" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerBreaker" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Bornera" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerBornera" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCableado" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerIluminacion" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerLimpieza" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Mandos" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerMandos" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="DPS" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerDPS" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Contador de descargas -->
+    <TableLayout style="@style/TablaStretchAllMontecitos">
+
+        <TableRow>
+            <TextView android:text="Contador de descargas" style="@style/TituloTablaMontecitos.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASES" style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+            <TextView android:text="PRIM." style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+            <TextView android:text="SECUND." style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE R" style="@style/TextoEncabezadoMontecitos" />
+            <EditText android:id="@+id/editTextPrimR" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+            <EditText android:id="@+id/editTextSecR" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE S" style="@style/TextoEncabezadoMontecitos" />
+            <EditText android:id="@+id/editTextPrimS" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+            <EditText android:id="@+id/editTextSecS" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE T" style="@style/TextoEncabezadoMontecitos" />
+            <EditText android:id="@+id/editTextPrimT" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+            <EditText android:id="@+id/editTextSecT" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Temperaturas -->
+    <TableLayout style="@style/TablaStretchAllMontecitos">
+
+        <TableRow>
+            <TextView android:text="TEMPERATURAS" style="@style/TituloTablaMontecitos.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aceite" style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+            <TextView android:text="AT" style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+            <TextView android:text="BT" style="@style/TextoEncabezadoMontecitos" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <EditText android:id="@+id/editTextAceite" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+            <EditText android:id="@+id/editTextAT" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+            <EditText android:id="@+id/editTextBT" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:gravity="center" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Estado silica gel, Color GEL, Posición conmutador -->
+    <TableLayout style="@style/TablaStretchAllMontecitos">
+
+        <TableRow>
+            <TextView android:text="Estado silica gel" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <Spinner android:id="@+id/spinnerEstadoSilicaGel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:padding="4dp" android:gravity="center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Color actual del GEL" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <EditText android:id="@+id/editTextColorGel" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:inputType="text" android:textColor="#000000" android:gravity="center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Posición conmutador" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+            <EditText android:id="@+id/editTextPosicionConmutador" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:inputType="text" android:textColor="#000000" android:gravity="center" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Tabla Cuba -->
+    <TableLayout style="@style/TablaCubaMontecitos">
+
+        <TableRow style="@style/EncabezadoCubaMontecitos">
+            <TextView android:text="Cuba" style="@style/TextoCubaMontecitos" />
+            <TextView android:text="20°C" style="@style/TextoCubaMontecitos" />
+            <TextView android:text="25°C" style="@style/TextoCubaMontecitos" />
+            <TextView android:text="80°C" style="@style/TextoCubaMontecitos" />
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaMontecitos" />
+        </TableRow>
+
+        <TableRow style="@style/FilaCubaMontecitos">
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaMontecitos" />
+
+            <RadioGroup android:id="@+id/radioGroupTemperaturaCuba" style="@style/RadioGroupMontecitos.Span3">
+                <RadioButton android:id="@+id/radioCuba20" android:text="" style="@style/RadioButtonMontecitos" />
+                <RadioButton android:id="@+id/radioCuba25" android:text="" style="@style/RadioButtonMontecitos" />
+                <RadioButton android:id="@+id/radioCuba80" android:text="" style="@style/RadioButtonMontecitos" />
+            </RadioGroup>
+
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaMontecitos" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesMontecitos" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesMontecitos" />
+
+</LinearLayout>
+

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaReconectadorEntrada2" style="@style/TablaCulebra">
+
+        <TableRow>
+            <TextView android:text="SISTEMA FOTO-VOCANICO" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaCulebra" />
+            <TextView android:text="ESTADO" style="@style/EncabezadoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado De Inversores" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstadoinversores" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Braker´s DC" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerBrakerDC" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Braker´s AC" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerBrakerAC" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Led´De Operaciones" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerLedsOperaciones" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza Gabinete" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerLimpiezaGabinete" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sist. Tierra" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerSisyt_tierra" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Paneles Solares" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerPaneles_solares" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Estructura" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstado_Estructura" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Baterias De Respaldo" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerBaterias_respaldo" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Rdtado Gabinete" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstado_Gabinete" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Baterias" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerVoltaje_Baterias" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Paneles" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerVoltaje_Paneles" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesCulebra" />
+    <EditText android:id="@+id/editObservaciones9" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesCulebra" />
+
+    <TextView android:text="OBSERVACIONES GENERALES Y/O LOCATIVAS" style="@style/LabelObservacionesCulebra" />
+    <EditText android:id="@+id/editObservaciones10" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesCulebra" />
+
+</LinearLayout>
+

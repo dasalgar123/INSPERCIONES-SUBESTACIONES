@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:stretchColumns="1,2" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="PATIO" android:textSize="18sp" android:textStyle="bold" android:textColor="#000000" android:gravity="center" android:padding="8dp" style="@style/TituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Óptima" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+            <TextView android:text="Regular" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioIluminacionOptimaPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioIluminacionRegularPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Sí" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+            <TextView android:text="No" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Lum. defectuosas" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioLumSiPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioLumNoPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Óptimo" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+            <TextView android:text="Regular" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioAseoOptimoPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioAseoRegularPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Escaza" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+            <TextView android:text="Abundante" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioMalezaEscazaPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioMalezaAbundantePt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Óptimo" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+            <TextView android:text="Mal Estado" android:gravity="center" android:textColor="#000000" android:padding="4dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tapas Cárcamos" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioTapasOptimoPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioTapasMalEstadoPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extintores" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioExtintoresOptimoPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioExtintoresMalEstadoPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Ahuyentadores de roedores" android:textColor="#000000" android:padding="8dp" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/radioAhuyentadoresOptimoPt" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioAhuyentadoresMalEstadoPt" style="@style/RadioButtonEscobal" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones8" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+    <TextView android:text="OBSERVACIONES GENERALES Y/O LOCATIVAS:" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones9" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+</LinearLayout>
+

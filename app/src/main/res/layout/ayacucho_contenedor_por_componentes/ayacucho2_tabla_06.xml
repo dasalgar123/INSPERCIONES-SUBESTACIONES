@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="PATIO" android:gravity="center" android:padding="8dp" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Óptima" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioIluminacionOptimaPatio" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioIluminacionRegularPatio" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Sí" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="No" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Lum. defectuosas" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioLumDefSiPatio" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioLumDefNoPatio" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Óptima" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAseoOptimoPatio" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAseoRegularPatio" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones16" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+    <TextView android:text="MODULO DE TRANSFERENCIA Y CARGADOR DE BATERÍAS" android:gravity="center" android:padding="8dp" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Óptimo" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioIluminacionOptimoModulo" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioIluminacionRegularModulo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAseoOptimoModulo" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAseoRegularModulo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aire acondicionado" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAireOptimoModulo" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAireRegularModulo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Funcionando" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Fuera Serv." android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sensor para roedores" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioSensorFuncModulo" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioSensorFallaModulo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones17" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+    <TextView android:text="MODULO DE SERVICIOS AUXILIARES" android:gravity="center" android:padding="8dp" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Óptimo" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioIluminacionOptimoServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioIluminacionRegularServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAseoOptimoServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAseoRegularServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aire acondicionado" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAireOptimoServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAireRegularServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Funcionando" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Fuera Serv." android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sensor para roedores" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioSensorFuncionandoServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioSensorFallaServiciosAuxiliares" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones18" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+    <TextView android:text="OBSERVACIONES GENERALES" style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones19" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

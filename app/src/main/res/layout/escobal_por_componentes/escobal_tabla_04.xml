@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaTransformadorDescargas" android:layout_marginTop="16dp" android:padding="8dp" android:stretchColumns="*" style="@style/TablaEscobal">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="TRANSFORMADOR" style="@style/TituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="34.5/13.8 KV; 10/12.5 MVA; ABB" style="@style/SubtituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:layout_span="3" android:gravity="center" android:padding="6dp" android:text="Cont. Descargas" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:gravity="center" android:padding="6dp" android:text="FASES" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:gravity="center" android:padding="6dp" android:text="Alta" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:gravity="center" android:padding="6dp" android:text="Baja" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:padding="6dp" android:text="FASE R" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editAltaR" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+            <EditText android:id="@+id/editBajaR" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:padding="6dp" android:text="FASE S" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editAltaS" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+            <EditText android:id="@+id/editBajaS" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:padding="6dp" android:text="FASE T" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editAltaT" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+            <EditText android:id="@+id/editBajaT" android:hint="" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+    <HorizontalScrollView style="@style/HorizontalScrollEscobal">
+
+        <TableLayout android:id="@+id/tablaTemperaturas" style="@style/TablaHorizontalEscobal">
+
+            <TableRow>
+                <TextView android:layout_span="3" android:gravity="center" android:padding="6dp" android:text="TEMPERATURAS" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:gravity="center" android:padding="6dp" android:text="SILICA GEL" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:gravity="center" android:padding="6dp" android:text="POSICIÓN CONMUTADOR" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <EditText android:id="@+id/editAceite" android:hint="Aceite" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+                <EditText android:id="@+id/editDevAT" android:hint="DEV AT" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+                <EditText android:id="@+id/editDevBT" android:hint="DEV BT" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+                <Spinner android:id="@+id/spinnerSilicaGel" style="@style/SpinnerTablaEscobal" />
+                <EditText android:id="@+id/editPosicionConmutador" android:hint="Posición Conmutador" android:inputType="text" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TableLayout android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4" style="@style/TablaTemperaturasEscobal">
+
+        <TableRow style="@style/FilaTemperaturaEscobal">
+            <TextView android:text="Cuba" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="20°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="25°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="80°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+        </TableRow>
+
+        <TableRow style="@style/FilaTemperaturaEscobal.Contenido">
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+            <RadioGroup style="@style/RadioGroupTemperaturaEscobal">
+                <RadioButton android:id="@+id/radioCuba20" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+                <RadioButton android:id="@+id/radioCuba25" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+                <RadioButton android:id="@+id/radioCuba80" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+            </RadioGroup>
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4" style="@style/TablaTemperaturasEscobal">
+
+        <TableRow style="@style/FilaTemperaturaEscobal">
+            <TextView android:text="OLTC" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="20°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="25°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="80°C" style="@style/TextoTemperaturaEscobal" />
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+        </TableRow>
+
+        <TableRow style="@style/FilaTemperaturaEscobal.Contenido">
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaOLTC" style="@style/RadioGroupTemperaturaEscobal">
+                <RadioButton android:id="@+id/radioOLTC20" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+                <RadioButton android:id="@+id/radioOLTC25" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+                <RadioButton android:id="@+id/radioOLTC80" android:text="" style="@style/RadioButtonTemperaturaEscobal" />
+            </RadioGroup>
+            <TextView android:text="" android:padding="8dp" style="@style/TextoTemperaturaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones2" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+    <TextView android:text="NIVEL 13.8KV" style="@style/TituloSeccionEscobal" />
+
+</LinearLayout>
+

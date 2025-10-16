@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/ContenedorTablaSaman">
+
+        <TextView android:text="TRANSFORMADOR" style="@style/TituloTablaSaman" />
+
+        <TextView android:text="34.5/13.8 KV; 15/18 MVA;\nSIEMENS" style="@style/SubtituloTablaSaman" />
+
+        <TextView android:text="Cont. Descargas" android:background="#CCCCCC" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" style="@style/TituloTablaSaman" />
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="FASES" android:layout_weight="1" android:background="#D0D0D0" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" style="@style/TextoElementoSaman" />
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:background="#D0D0D0" android:orientation="horizontal">
+                <TextView android:text="Alta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+                <TextView android:text="Baja" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="FASE R" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" style="@style/TextoElementoSaman" />
+            <EditText android:id="@+id/edit_fase_r_alta" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+            <EditText android:id="@+id/edit_fase_r_baja" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="FASE S" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" style="@style/TextoElementoSaman" />
+            <EditText android:id="@+id/edit_fase_s_alta" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+            <EditText android:id="@+id/edit_fase_s_baja" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="FASE T" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" style="@style/TextoElementoSaman" />
+            <EditText android:id="@+id/edit_fase_t_alta" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+            <EditText android:id="@+id/edit_fase_t_baja" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/ContenedorTemperaturasSaman">
+
+            <LinearLayout style="@style/FilaTablaSaman">
+                <TextView android:text="ACEITE" style="@style/EncabezadoTemperaturaSaman" />
+                <TextView android:text="DEV AT" style="@style/EncabezadoTemperaturaSaman" />
+                <TextView android:text="DEV BT" style="@style/EncabezadoTemperaturaSaman" />
+                <TextView android:text="SILICA GEL" style="@style/EncabezadoTemperaturaSaman" />
+                <TextView android:text="POSICION\nCONMUTADOR" style="@style/EncabezadoTemperaturaSaman" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/FilaTablaSaman">
+                <EditText android:id="@+id/edit_aceite" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+                <EditText android:id="@+id/edit_dev_at" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+                <EditText android:id="@+id/edit_dev_bt" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+                <Spinner android:id="@+id/spinner_silica_gel" android:padding="8dp" style="@style/SpinnerEstadoSaman" />
+                <EditText android:id="@+id/edit_posicion_conmutador" android:inputType="text" android:padding="8dp" style="@style/EditTextTablaSaman" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TableLayout style="@style/TablaCubaSaman">
+
+        <TableRow style="@style/FilaCubaEncabezadoSaman">
+            <TextView android:text="Cuba" style="@style/TextoCubaSaman" />
+            <TextView android:text="20°C" style="@style/TextoCubaSaman" />
+            <TextView android:text="25°C" style="@style/TextoCubaSaman" />
+            <TextView android:text="80°C" style="@style/TextoCubaSaman" />
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaSaman" />
+        </TableRow>
+
+        <TableRow style="@style/FilaCubaContenidoSaman">
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaSaman" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaCuba" style="@style/RadioGroupCubaSaman">
+                <RadioButton android:id="@+id/radioCuba20" android:text="" style="@style/RadioButtonCubaSaman" />
+                <RadioButton android:id="@+id/radioCuba25" android:text="" style="@style/RadioButtonCubaSaman" />
+                <RadioButton android:id="@+id/radioCuba80" android:text="" style="@style/RadioButtonCubaSaman" />
+            </RadioGroup>
+            <TextView android:text="" android:padding="8dp" style="@style/TextoCubaSaman" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesSaman" />
+    <EditText android:id="@+id/editObservaciones2" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesSaman" />
+
+    <TextView android:text="NIVEL 13.8KV" style="@style/TituloSeccionSaman" />
+
+</LinearLayout>
+

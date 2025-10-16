@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="Revisado por" style="@style/LabelCampoEscobal" />
+    <EditText android:id="@+id/editRevisado" android:hint="Revisado por" android:inputType="text" style="@style/CampoTextoEscobal" />
+
+    <TextView android:text="Cargo" style="@style/LabelCampoEscobal" />
+    <EditText android:id="@+id/editCargo" android:hint="Cargo" android:inputType="text" style="@style/CampoTextoEscobal" />
+
+    <Button android:id="@+id/btnFirmar" android:text="FIRMAR" style="@style/BotonPrincipalEscobal" />
+
+    <ImageView android:id="@+id/imageViewFirma" style="@style/ImagenFirmaEscobal" />
+
+    <Button android:id="@+id/btnGuardar" android:text="GUARDAR" style="@style/BotonPrincipalEscobal" />
+
+</LinearLayout>
+

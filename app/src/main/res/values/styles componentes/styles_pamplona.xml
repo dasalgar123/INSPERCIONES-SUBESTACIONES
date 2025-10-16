@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Título Principal -->
+    <style name="TituloPrincipalPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">36dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label de campo -->
+    <style name="LabelCampoPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Campo de texto -->
+    <style name="CampoTextoPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- Texto de instrucciones -->
+    <style name="TextoInstruccionesPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Botón principal -->
+    <style name="BotonPrincipalPamplona">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">32dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <!-- Imagen de firma -->
+    <style name="ImagenFirmaPamplona">
+        <item name="android:layout_width">200dp</item>
+        <item name="android:layout_height">200dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">#CCCCCC</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+
+    <!-- ScrollView -->
+    <style name="ScrollViewFormularioPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:paddingBottom">72dp</item>
+    </style>
+
+    <!-- Contenedor del formulario -->
+    <style name="ContenedorFormularioPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!-- Título de sección -->
+    <style name="TituloSeccionPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Tabla principal -->
+    <style name="TablaPrincipalPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <!-- Título de tabla -->
+    <style name="TituloTablaPamplona">
+        <item name="android:layout_span">2</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label de tabla -->
+    <style name="LabelTablaPamplona">
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Elemento de tabla -->
+    <style name="ElementoTablaPamplona">
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Spinner en tabla -->
+    <style name="SpinnerTablaPamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Label de observaciones -->
+    <style name="LabelObservacionesPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:text">OBSERVACIONES</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Campo de observaciones -->
+    <style name="CampoObservacionesPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">150dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:gravity">top|start</item>
+        <item name="android:inputType">textMultiLine</item>
+        <item name="android:minLines">5</item>
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- HorizontalScrollView -->
+    <style name="HorizontalScrollPamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:scrollbars">horizontal</item>
+    </style>
+
+    <!-- Tabla horizontal -->
+    <style name="TablaHorizontalPamplona">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:stretchColumns">*</item>
+    </style>
+
+    <!-- Texto en tabla horizontal -->
+    <style name="TextoTablaHorizontalPamplona">
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="TextoTablaHorizontalPamplona.Bold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Campo en tabla horizontal -->
+    <style name="CampoTablaHorizontalPamplona">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="CampoTablaHorizontalPamplona.Ancho120">
+        <item name="android:layout_width">120dp</item>
+    </style>
+
+    <!-- EditText con centro de gravedad -->
+    <style name="CampoTextoTablaPamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="CampoTextoTablaPamplona.Center">
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- TableRow para Nivel de Aceite -->
+    <style name="TableRowNivelAceitePamplona">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#CCCCCC</item>
+    </style>
+
+    <!-- Texto para Nivel de Aceite -->
+    <style name="TextoNivelAceitePamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- RadioGroup para Nivel de Aceite -->
+    <style name="RadioGroupNivelAceitePamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_span">3</item>
+        <item name="android:layout_weight">3</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <!-- RadioButton para Nivel -->
+    <style name="RadioButtonNivelPamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:text"></item>
+    </style>
+
+    <!-- Encabezado con span 3 -->
+    <style name="TituloTablaPamplona.Span3">
+        <item name="android:layout_span">3</item>
+    </style>
+
+    <!-- RadioGroup general horizontal -->
+    <style name="RadioGroupPamplona">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">2</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+</resources>
+

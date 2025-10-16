@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaInstalacionesGenerales" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="INSTALACIONES GENERALES" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaCulebra" />
+            <TextView android:text="Mal Est." style="@style/TextoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioIluminacionOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioIluminacionMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioAseoOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioAseoMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioMalezaOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioMalezaMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Encerramiento" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioEncerramientoOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioEncerramientoMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Luminarias" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioLuminariasOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioLuminariasMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tapas Cárcamos" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioTapasCarcamosOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioTapasCarcamosMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Ahuyentador avifauna" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioAhuyentadorAvifaunaOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioAhuyentadorAvifaunaMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extintores" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioExtintoresOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioExtintoresMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado bases" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioEstadoBasesOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioEstadoBasesMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Motobomba" style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioMotobombaOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioMotobombaMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Trafo. Serv. Aux." style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioTrafoServAuxOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioTrafoServAuxMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Serv. Aux." style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioVoltajeServAuxOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioVoltajeServAuxMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente Serv. Aux." style="@style/TextoTablaCulebra" />
+            <RadioGroup style="@style/RadioGroupCulebra">
+                <RadioButton android:id="@+id/radioCorrienteServAuxOptimoInstalaciones" />
+                <RadioButton android:id="@+id/radioCorrienteServAuxMalEstadoInstalaciones" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesCulebra" />
+    <EditText android:id="@+id/editObservaciones8" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesCulebra" />
+
+</LinearLayout>
+

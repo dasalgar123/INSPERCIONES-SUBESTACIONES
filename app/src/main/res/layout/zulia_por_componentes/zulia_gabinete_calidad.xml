@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalZulia">
+
+        <TableRow>
+            <TextView android:text="GABINETE CALIDAD DE LA POTENCIA" android:layout_span="3" style="@style/TituloTablaZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalZulia" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalZulia" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/ElementoTablaZulia.Peso2" />
+            <RadioGroup android:id="@+id/radioGroupAseoGabinete" style="@style/RadioGroupNivelAceiteZulia">
+                <RadioButton android:id="@+id/radioAseoOptimoGabinete" style="@style/RadioButtonNivelZulia" />
+                <RadioButton android:id="@+id/radioAseoRegularGabinete" style="@style/RadioButtonNivelZulia" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaZulia.Peso2" />
+            <RadioGroup android:id="@+id/radioGroupIluminacionGabinete" style="@style/RadioGroupNivelAceiteZulia">
+                <RadioButton android:id="@+id/radioIluminacionOptimoGabinete" style="@style/RadioButtonNivelZulia" />
+                <RadioButton android:id="@+id/radioIluminacionRegularGabinete" style="@style/RadioButtonNivelZulia" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Leds operación" style="@style/ElementoTablaZulia.Peso2" />
+            <RadioGroup android:id="@+id/radioGroupLedsGabinete" style="@style/RadioGroupNivelAceiteZulia">
+                <RadioButton android:id="@+id/radioLedsOptimoGabinete" style="@style/RadioButtonNivelZulia" />
+                <RadioButton android:id="@+id/radioLedsRegularGabinete" style="@style/RadioButtonNivelZulia" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones" style="@style/ElementoTablaZulia.Peso2" />
+            <RadioGroup android:id="@+id/radioGroupConexionesGabinete" style="@style/RadioGroupNivelAceiteZulia">
+                <RadioButton android:id="@+id/radioConexionesOptimoGabinete" style="@style/RadioButtonNivelZulia" />
+                <RadioButton android:id="@+id/radioConexionesRegularGabinete" style="@style/RadioButtonNivelZulia" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Gabinete" style="@style/ElementoTablaZulia.Peso2" />
+            <RadioGroup android:id="@+id/radioGroupEstadoGabinete" style="@style/RadioGroupNivelAceiteZulia">
+                <RadioButton android:id="@+id/radioEstadoOptimoGabinete" style="@style/RadioButtonNivelZulia" />
+                <RadioButton android:id="@+id/radioEstadoRegularGabinete" style="@style/RadioButtonNivelZulia" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesZulia" />
+
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesZulia" />
+
+</LinearLayout>
+

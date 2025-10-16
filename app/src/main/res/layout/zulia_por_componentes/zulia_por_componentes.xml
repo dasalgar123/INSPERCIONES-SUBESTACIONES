@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ScrollView tools:ignore="MissingConstraints" style="@style/ScrollViewFormularioZulia">
+
+        <LinearLayout android:id="@+id/contenedorFormulario" style="@style/ContenedorFormularioZulia">
+            
+            <include layout="@layout/zulia_encabezado" />
+            
+            <include layout="@layout/zulia_nivel_345kv" />
+            
+            <include layout="@layout/zulia_tabla_01" />
+            
+            <include layout="@layout/zulia_tabla_02" />
+            
+            <include layout="@layout/zulia_tabla_03" />
+            
+            <include layout="@layout/zulia_tabla_04" />
+            
+            <include layout="@layout/zulia_modulo_comunicaciones" />
+            
+            <include layout="@layout/zulia_gabinete_calidad" />
+            
+            <include layout="@layout/zulia_instalaciones_generales" />
+            
+            <include layout="@layout/zulia_sistema_fotovoltaico" />
+            
+            <include layout="@layout/zulia_campo_final" />
+            
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="MODULO CELDAS Y SALIDA ALIMENTADORES 13.8 KV" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout android:stretchColumns="1" android:padding="16dp" style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="CELDA" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="A 21" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Rele de protección" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerRele_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Equipo de medida" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerEquipo_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Mandos" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerMandos_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Señalización" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerSenalizacion_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Borneras" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerBorneras_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cableado" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerCableado_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cable de potencia" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerPotencia_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aisl. Cuchillas Secc." android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerCuchillas_A21_13_8" style="@style/SpinnerAyacucho.Dropdown" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout android:stretchColumns="1" android:padding="16dp" style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR \nSERVICIOS AUXILIARES \n13.200/220/127V" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="ESTADO" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Conectores" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerConectores_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Bujes de alta" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerAlta_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cable de potencia" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerPotencia_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Bujes de baja" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerBaja_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerIluminacion_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Puesta a tierra" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerTierra_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Limpieza" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinnerLimpieza_TSA_13_2" style="@style/SpinnerAyacucho.Match" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones13" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalMontecitos">
+
+        <TableRow>
+            <TextView android:text="CORTA CIRCUITO CTO. AEROPUERTO CC" style="@style/TituloTablaMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE A" style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE B" style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE C" style="@style/LabelTablaMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico equipo" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEstadoFisicoA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEstadoFisicoB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEstadoFisicoC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aisladores" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoAisladoresA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoAisladoresB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoAisladoresC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConectoresA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConectoresB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConectoresC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Enganche (Lam - Gat)" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEngancheA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEngancheB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoEngancheC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductor" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConductorA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConductorB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerCcAeropuertoConductorC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

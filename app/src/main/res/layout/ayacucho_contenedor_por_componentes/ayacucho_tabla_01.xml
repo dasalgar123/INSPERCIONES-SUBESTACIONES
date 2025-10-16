@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 115KV" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="INTERRUPTOR" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="I A11" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Porcelana" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_porcelana" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_conectores" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Presion de SF6" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_sf6" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Bornenas" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_borneras" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_cableado" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Breaker" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_breaker" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminacion" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_iluminacion" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_limpieza" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Mandos" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_mandos" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Pilotos" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_pilotos" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sistema mecanico" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_sistema_mecanico" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Gab. Control" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_gab_control" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aisladores" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_aisladores" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Puesta a tierra" style="@style/LabelTablaAyacucho" />
+            <Spinner android:id="@+id/spinner_tierra" android:gravity="center" style="@style/SpinnerAyacucho" />
+        </TableRow>
+    </TableLayout>
+
+</LinearLayout>
+

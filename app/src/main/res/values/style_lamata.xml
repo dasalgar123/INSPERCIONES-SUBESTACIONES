@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- Estilo para las etiquetas de texto del formulario (Ej: "Número de OT") -->
+    <style name="Lamata_EtiquetaFormulario">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <!-- Estilo para los campos de texto del formulario -->
+    <style name="Lamata_CampoFormulario">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/textColorPrimary</item>
+        <item name="android:textColorHint">@color/colorHint</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Estilo para campos automáticos (deshabilitados) -->
+    <style name="Lamata_CampoAutomatico">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/textColorSecondary</item>
+        <item name="android:textColorHint">@color/colorHint</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">#F5F5F5</item>
+        <item name="android:enabled">false</item>
+        <item name="android:focusable">false</item>
+    </style>
+
+    <!-- Estilo para el Título Principal del Formulario -->
+    <style name="Lamata_TituloPrincipal"><item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+
+    <!-- 1. Estilo principal para el CardView: Fondo blanco -->
+    <style name="Lamata_CardViewStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">8dp</item>
+        <!-- AÑADIDO: Fondo de la tarjeta explícitamente blanco -->
+        <item name="cardBackgroundColor">@android:color/white</item>
+    </style>
+
+    <!-- 2. Estilo para las celdas de texto: Texto negro -->
+    <style name="Lamata_CeldaEncabezadoElemento">
+        <item name="android:layout_width">120dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textStyle">bold</item>
+        <!-- AÑADIDO: Color del texto explícitamente negro -->
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <!-- 3. Título de la sección: Texto negro (el fondo ya es azul claro) -->
+    <style name="Lamata_TituloSeccionObservaciones">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">#B2EBF2</item>
+        <!-- AÑADIDO: Color del texto explícitamente negro -->
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <!-- =============================================================== -->
+    <!--            EL RESTO DE ESTILOS NO NECESITAN CAMBIOS             -->
+    <!-- =============================================================== -->
+
+    <style name="Lamata_ContenedorVertical">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="Lamata_TablaPrincipal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:stretchColumns">1,2,3</item>
+    </style>
+
+
+    <style name="Lamata_Opciones">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:stretchColumns">1,2,3</item>
+        <item name="android:textSize">12dp</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="Lamata_CeldaEncabezadoFase" parent="Lamata_CeldaEncabezadoElemento">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Lamata_SpinnerFilaTabla">
+        <item name="android:layout_height">48dp</item>
+    </style>
+
+    <style name="Lamata_EditTextObservaciones">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">120dp</item>
+        <item name="android:gravity">top|start</item>
+        <item name="android:inputType">textCapSentences|textNoSuggestions</item>
+        <item name="android:background">@android:drawable/edit_text</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:hint">Digite aquí sus observaciones sobre el estado del equipo...</item>
+        <item name="android:textColor">@color/textColorPrimary</item>
+        <item name="android:textColorHint">@color/colorHint</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:imeOptions">flagNoExtractUi|flagNoEnterAction</item>
+        <item name="android:privateImeOptions">disableStylusHandwriting=true;disableVoiceInput=true</item>
+        <item name="android:maxLines">10</item>
+        <item name="android:scrollbars">vertical</item>
+    </style>
+
+    <style name="Lamata_BotonPrincipal">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:backgroundTint">#00BCD4</item> <!-- Color cian, puedes cambiarlo -->
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+    </style>
+
+    <style name="Lamata_VisorFirma">
+        <item name="android:layout_width">200dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">?attr/dividerHorizontal</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+
+    <!-- NUEVO: Estilo para las celdas de encabezado con texto vertical -->
+    <style name="Lamata_CeldaEncabezadoVertical" parent="Lamata_CeldaEncabezadoElemento">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:rotation">270</item>
+        <item name="android:layout_height">80dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:stretchColumns="1,2" style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow>
+            <TextView android:text="PATIO" android:layout_span="3" android:gravity="center" android:textSize="18sp" style="@style/TituloSeccionAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="DETALLE" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Óptima" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Regular" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbIluminacionOptimaPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbIluminacionRegularPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaHorizontalAguachica" />
+            <TextView android:text="Sí" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="No" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Lum. defectuosa" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbLumDefectuosaSiPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbLumDefectuosaNoPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaHorizontalAguachica" />
+            <TextView android:text="Óptima" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Regular" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:layout_span="2" android:orientation="horizontal">
+                <RadioButton android:id="@+id/rbAseoOptimoPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbAseoRegularPatio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones18" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

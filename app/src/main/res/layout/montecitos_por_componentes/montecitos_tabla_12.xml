@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalMontecitos">
+
+        <TableRow>
+            <TextView android:text="INSTALACIONES/LOCATIVAS" style="@style/TituloTablaMontecitos.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Óptima" style="@style/TextoEncabezadoMontecitos" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioIluminacionOptima" />
+                <RadioButton android:id="@+id/radioIluminacionRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Sí" style="@style/TextoEncabezadoMontecitos" />
+            <TextView android:text="No" style="@style/TextoEncabezadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioAseoSi" />
+                <RadioButton android:id="@+id/radioAseoNo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioMalezaSi" />
+                <RadioButton android:id="@+id/radioMalezaNo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" />
+            <TextView android:text="Óptima" style="@style/TextoEncabezadoMontecitos" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Triturado" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioTrituradoOptimo" />
+                <RadioButton android:id="@+id/radioTrituradoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Encerramiento" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioEncerramientoOptimo" />
+                <RadioButton android:id="@+id/radioEncerramientoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Candado" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioCandadoOptimo" />
+                <RadioButton android:id="@+id/radioCandadoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Acceso vehicular" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioAccesoVehicularOptimo" />
+                <RadioButton android:id="@+id/radioAccesoVehicularRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Zona Tránsito Vehicular" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioZonaTransitoVehicularOptimo" />
+                <RadioButton android:id="@+id/radioZonaTransitoVehicularRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Canal. aguas lluvias" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioCanalAguasLluviasOptimo" />
+                <RadioButton android:id="@+id/radioCanalAguasLluviasRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cámara Vigilancia" android:padding="8dp" android:textColor="#000000" />
+            <RadioGroup style="@style/RadioGroupMontecitos">
+                <RadioButton android:id="@+id/radioCamaraVigilanciaOptimo" />
+                <RadioButton android:id="@+id/radioCamaraVigilanciaRegular" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesMontecitos" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesMontecitos" />
+
+</LinearLayout>
+

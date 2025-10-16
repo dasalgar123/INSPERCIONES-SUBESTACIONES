@@ -27,22 +27,48 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
-        enableEdgeToEdge()
-        setContentView(R.layout.activity_main)
+        try {
+            Log.d("MainActivity", "Iniciando MainActivity...")
+            
+            AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
+            enableEdgeToEdge()
+            setContentView(R.layout.activity_main)
+            
+            Log.d("MainActivity", "Layout cargado correctamente")
 
-        auth = Firebase.auth
-        db = FirebaseFirestore.getInstance()
-
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
+            auth = Firebase.auth
+            db = FirebaseFirestore.getInstance()
+            
+            Log.d("MainActivity", "Firebase inicializado correctamente")
+            
+        } catch (e: Exception) {
+            Log.e("MainActivity", "Error en onCreate: ${e.message}", e)
+            // Mostrar error al usuario
+            Toast.makeText(this, "Error al cargar la aplicación: ${e.message}", Toast.LENGTH_LONG).show()
         }
 
-        val btnRegistrarme = findViewById<Button>(R.id.button2)
-        btnRegistrarme.setOnClickListener {
-            startActivity(Intent(this, RegistrarseActivity::class.java))
+        try {
+            ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+                val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+                v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+                insets
+            }
+
+            val btnRegistrarme = findViewById<Button>(R.id.button2)
+            btnRegistrarme.setOnClickListener {
+                try {
+                    startActivity(Intent(this, RegistrarseActivity::class.java))
+                } catch (e: Exception) {
+                    Log.e("MainActivity", "Error al abrir RegistrarseActivity: ${e.message}", e)
+                    Toast.makeText(this, "Error al abrir registro: ${e.message}", Toast.LENGTH_SHORT).show()
+                }
+            }
+            
+            Log.d("MainActivity", "Botón registrarse configurado correctamente")
+            
+        } catch (e: Exception) {
+            Log.e("MainActivity", "Error configurando botones: ${e.message}", e)
+            Toast.makeText(this, "Error configurando interfaz: ${e.message}", Toast.LENGTH_SHORT).show()
         }
 
         val btnIniciarSesion = findViewById<Button>(R.id.button)

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaReconectadorEntrada" style="@style/TablaCulebra">
+
+        <TableRow>
+            <TextView android:text="RECONECTADOR DE ENTRADA" style="@style/TituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="34.5 KV RC3-05" style="@style/SubtituloTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaCulebra" />
+            <TextView android:text="ESTADO" style="@style/EncabezadoTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico tanque" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoTanque" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico del gabinete" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoGabinete" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerBreakers" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerDisplay" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo del gabinete" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerAseoGabinete" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Op. remota" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerOpRemota" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerPruebaAC" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/TextoTablaCulebra" />
+            <Spinner android:id="@+id/spinnerPruebaDC" style="@style/SpinnerTablaCulebra" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/TextoTablaCulebra" />
+            <EditText android:id="@+id/editTextNoManiobras" android:hint="" style="@style/EditTextTablaCulebra" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

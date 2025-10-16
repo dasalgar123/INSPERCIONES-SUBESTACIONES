@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF" >
+
+    <ScrollView tools:ignore="MissingConstraints" style="@style/ScrollViewFormulario">
+
+    <LinearLayout android:id="@+id/contenedorFormulario" style="@style/ContenedorFormulario">
+       
+        <include layout="@layout/cachira_encabezado" />
+        
+        <include layout="@layout/cachira_tabla_01" />
+        
+        <include layout="@layout/cachira_tabla_02" />
+        
+        <include layout="@layout/cachira_tabla_03" />
+        
+        <include layout="@layout/cachira_tabla_04" />
+        
+        <include layout="@layout/cachira_campo_final" />
+
+    </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

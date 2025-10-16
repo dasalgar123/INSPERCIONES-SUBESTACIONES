@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 34.5" style="@style/TituloSeccionAguachica" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="1,2" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="TRANSFORMADORES" android:textSize="14sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="34.5/13.8 KV;\n14/18 MVA;\nSIEMENS" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="34.5/13.8 KV;\n10/12.5 MVA;\nABB" android:gravity="center" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de alta" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerBujesAltaSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerBujesAltaAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de baja" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerBujesBajaSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerBujesBajaAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro del aceite" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerTermometroAceiteSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerTermometroAceiteAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro devanado" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerTermometroDevanadoSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerTermometroDevanadoAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cable de potencia" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerCablePotenciaSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerCablePotenciaAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Breaker" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerBreakerSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerBreakerAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bornera" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerBorneraSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerBorneraAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerCableadoAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Iluminación" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerIluminacionSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerIluminacionAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerLimpiezaAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Mandos" android:textSize="12sp" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerMandosSiemens" style="@style/CampoTextoTablaAguachica" />
+                <Spinner android:id="@+id/spinnerMandosAbb" style="@style/CampoTextoTablaAguachica" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

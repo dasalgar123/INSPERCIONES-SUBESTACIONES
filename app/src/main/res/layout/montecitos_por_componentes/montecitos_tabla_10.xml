@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalMontecitos">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR DE CORRIENTE TI RC2-29" style="@style/TituloTablaMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE A" style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE B      " style="@style/LabelTablaMontecitos" />
+            <TextView android:text="FASE C   " style="@style/LabelTablaMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229ConectoresA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229ConectoresB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229ConectoresC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Porcelana" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229PorcelanaA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229PorcelanaB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229PorcelanaC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229LimpiezaA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229LimpiezaB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229LimpiezaC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229CableadoA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229CableadoB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229CableadoC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Puesta tierra" style="@style/ElementoTablaMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229TierraA" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229TierraB" style="@style/SpinnerEstadoMontecitos" />
+            <Spinner android:id="@+id/spinnerTiRc229TierraC" style="@style/SpinnerEstadoMontecitos" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

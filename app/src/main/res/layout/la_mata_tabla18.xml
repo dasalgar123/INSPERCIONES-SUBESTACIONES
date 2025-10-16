@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+        <TextView   android:text="MODULO 18 --- RECONECTADORES SALIDA 13.8KV " style="@style/Lamata_TituloSeccionObservaciones" />
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+        <TableLayout style="@style/Lamata_TablaPrincipal" android:stretchColumns="1,2">
+            <!-- Fila de Encabezados -->
+            <TableRow>
+                <TextView   android:text="ELEMENTOS"  style="@style/Lamata_CeldaEncabezadoElemento"/>
+                <TextView   android:text="FRC2-28" style="@style/Lamata_CeldaEncabezadoFase" />
+            </TableRow>
+            <!-- Fila 1: Tanque Reconectador -->
+            <TableRow       android:layout_marginTop="4dp">
+                <TextView    android:text="Tanque Reconectador" style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner     android:id="@+id/sp_al54_ETanqueReconectador"/>
+            </TableRow>
+                <TableRow       android:layout_marginTop="4dp">
+                <TextView   android:text="Conectores y bujes de entrada"   style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_al55_Conectoresybujesdeentrada" style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow       android:layout_marginTop="4dp">
+                <TextView   android:text="Conectores y bujes de salida" style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner     android:id="@+id/sp_al56_Conectoresybujesdesalida" style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_al59_NúmeroOperaciones"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow       android:layout_marginTop="4dp">
+                <TextView   android:text="DPS salida Reconectador" style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner     android:id="@+id/sp_al57_DPSsalidaReconectador" style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow       android:layout_marginTop="4dp">
+                <TextView    android:text="Sistema de puesta a tierra" style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner     android:id="@+id/sp_al58_DPSSistemadepuestaatierra"     style="@style/Lamata_SpinnerFilaTabla" />
+
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Número Operaciones" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Hermeticidad control"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba54_Hermeticidadcontrol"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Breaker AC Serv. Aux"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba55_BreakerACServAux"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Breaker Baterías"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba56_BreakerBaterías"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="DPS / Varistor"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba57_DPS_Varistor"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Limpieza Gab.Control"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba58_LimpiezaGabControl"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Estructura Soporte"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_ba59_EstructuraSoporte"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Baterías"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp54_Baterías"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Display"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp55_Display"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Prueba AC"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp56_DPruebaAC"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Prueba DC"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp57_PruebaDC"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Protector Avifauna"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp58_ProtectorAvifauna"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow        android:layout_marginTop="4dp">
+                <TextView    android:text="Cable de potencia"               style="@style/Lamata_CeldaEncabezadoElemento" />
+                <Spinner    android:id="@+id/sp_bp59_Cabledepotencia"     style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+        </TableLayout>
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="OBSERVACIONES  RECONECTADORES SALIDA 13.8KV " />
+        <EditText
+            android:id="@+id/edit_a61_Observaciones_tabla_345"
+            style="@style/Lamata_EditTextObservaciones"
+            />
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

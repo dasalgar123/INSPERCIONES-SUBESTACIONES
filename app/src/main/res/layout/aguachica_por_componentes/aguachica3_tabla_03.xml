@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:stretchColumns="1,2" style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow>
+            <TextView android:text="MODULO DE SERVICIOS AUXILIARES" android:layout_span="3" android:gravity="center" android:textSize="18sp" style="@style/TituloSeccionAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="DETALLE" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Óptimo" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Regular" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/rbIluminacionOptimoServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbIluminacionRegularServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/rbAseoOptimoServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbAseoRegularServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aire acondicionado" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/rbAireOptimoServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbAireRegularServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaHorizontalAguachica" />
+            <TextView android:text="Funcionando" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="Fuera Serv." android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sensor para roedores" style="@style/TextoTablaHorizontalAguachica" />
+            <RadioGroup android:orientation="horizontal" android:layout_span="2">
+                <RadioButton android:id="@+id/rbSensorFuncServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RadioButton android:id="@+id/rbSensorFueraServicios" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" />
+            </RadioGroup>
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones20" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

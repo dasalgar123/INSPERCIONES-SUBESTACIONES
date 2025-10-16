@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/ContenedorTablaSaman">
+
+        <TextView android:text="RECONECTADOR CIRCUITO 13.8 KV\nSAM_C69" style="@style/TituloTablaSaman" />
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="ELEMENTO" style="@style/LabelElementoSaman" />
+            <TextView android:text="ESTADO" style="@style/LabelEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Estado Físico Tanque" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_estado_fisico_tanque_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Estado Físico Gabinete" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_estado_fisico_gabinete_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Breakers" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_breakers_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Display" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_display_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Aseo gabinete" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_aseo_gabinete_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Op. Remota" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_op_remota_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Prueba de AC" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_prueba_ac_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Prueba de DC" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_prueba_dc_3" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="No. maniobras" style="@style/TextoElementoSaman" />
+            <EditText android:id="@+id/editText_no_maniobras_3" android:inputType="numberDecimal" style="@style/EditTextTablaSaman" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesSaman" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesSaman" />
+
+</LinearLayout>
+

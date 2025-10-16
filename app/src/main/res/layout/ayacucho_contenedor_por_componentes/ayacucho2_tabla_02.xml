@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="RECONECTADOR CIRCUITO\nBESOTE 13.8 KV" style="@style/TituloSeccionAyacucho" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1" android:padding="16dp" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="ELEMENTO" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="ESTADO" android:gravity="center" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Estado Físico Tanque" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerEstadoTanqueBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Estado Físico Gabinete" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerEstadoGabineteBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="BREAKERS" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerBreakersBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="DISPLAY" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerDisplayBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="ASEO GABINETE" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerAseoGabineteBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="OP. REMOTA" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerOpRemotaBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="PRUEBA DE AC" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPruebaACBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="PRUEBA DE DC" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPruebaDCBesote" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="No MANIOBRAS" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editTextNoManiobrasBesote" android:hint="No Man" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView android:text="RECONECTADOR CIRCUITO\nAYACUCHO 113.8 KV" style="@style/TituloSeccionAyacucho" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1" android:padding="16dp" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="ELEMENTO" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="ESTADO" android:gravity="center" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Estado Físico Tanque" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerEstadoTanqueAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Estado Físico Gabinete" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerEstadoGabineteAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="BREAKERS" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerBreakersAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="DISPLAY" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerDisplayAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="ASEO GABINETE" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerAseoGabineteAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="OP. REMOTA" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerOpRemotaAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="PRUEBA DE AC" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPruebaACAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="PRUEBA DE DC" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPruebaDCAyacucho" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="No MANIOBRAS" android:padding="6dp" style="@style/TextoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editTextNoManiobrasAyacucho" android:hint="No Man" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones12" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

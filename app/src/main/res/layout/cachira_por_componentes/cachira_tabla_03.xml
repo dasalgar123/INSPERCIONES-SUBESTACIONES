@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 13.8KV" style="@style/TituloSeccion" />
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <!-- Encabezado -->
+        <TableRow>
+            <TextView android:text="RECONECTADOR DE ENTRADA" android:layout_span="2" style="@style/TituloTabla" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="13.8 KV RC2-27" android:layout_span="2" style="@style/SubtituloTabla" />
+        </TableRow>
+
+        <!-- Fila de encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTabla"/>
+            <TextView android:text="ESTADO" style="@style/LabelTabla"/>
+        </TableRow>
+
+        <!-- Filas de elementos con Spinner -->
+        <TableRow>
+            <TextView android:text="Estado físico Tanque" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoTanque2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico del Gabinete" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoGabinete2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerBreakers2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerDisplay2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo del Gabinete" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerAseoGabinete2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Op. Remota" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerOpRemota2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerPruebaAC2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerPruebaDC2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <!-- Fila con EditText -->
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/ElementoTabla"/>
+            <EditText android:id="@+id/editTextManiobras2" android:hint="Ingrese número de maniobras" style="@style/CampoTextoTabla"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <!-- Encabezado -->
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE TENSIÓN" android:layout_span="2" style="@style/TituloTabla" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="34.5 KV TI-RC2-27" android:layout_span="2" style="@style/SubtituloTabla" />
+        </TableRow>
+
+        <!-- Fila de encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTabla"/>
+            <TextView android:text="ESTADO" style="@style/LabelTabla"/>
+        </TableRow>
+
+        <!-- Filas con elementos y spinners -->
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipo2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionesEntrada2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionadoSalida2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta a tierra" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConductoresTierra2" style="@style/SpinnerEstado" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta tierra" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionesTierra2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <!-- Encabezado -->
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE CORRIENTE" android:layout_span="2" style="@style/TituloTabla" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="TENSION 34.5 KV TU-RC2-27" android:layout_span="2" style="@style/SubtituloTabla" />
+        </TableRow>
+
+        <!-- Fila de encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTabla"/>
+            <TextView android:text="ESTADO" style="@style/LabelTabla"/>
+        </TableRow>
+
+        <!-- Filas con elementos y spinners -->
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoCorriente2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionesEntradaCorriente2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionadoSalidaCorriente2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta a tierra" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConductoresTierraCorriente2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta tierra" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerConexionesTierraCorriente2" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelCampo" />
+
+    <EditText android:id="@+id/editObservaciones3" style="@style/CampoObservaciones" />
+
+</LinearLayout>
+

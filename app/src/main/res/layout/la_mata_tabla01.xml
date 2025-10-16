@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO1 --- SECCIONADORA MONOPOLAR LLEGADA AYAA31 (0082) CS"
+            android:gravity="center"
+            android:textStyle="bold"/>
+
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2,3">
+
+            <!-- Fila de Encabezados -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="ELEMENTO" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE A" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE B" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE C" />
+            </TableRow>
+
+            <!-- Fila: Estado físico equipo -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Estado físico equipo" />
+
+                <Spinner
+                    android:id="@+id/sp_k10_monoAyaasiEstadoA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_n10_monoAyaasiEstadoB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_q10_monoAyaasiEstadoC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila: Aisladores -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Aisladores" />
+
+                <Spinner
+                    android:id="@+id/sp_k11_monoAyaasiAisladoresA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_n11_monoAyaasiAisladoresB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_q11_monoAyaasiAisladoresC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila: Conectores -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conectores" />
+
+                <Spinner
+                    android:id="@+id/sp_k12_monoAyaasiConectoresA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_n12_monoAyaasiConectoresB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_q12_monoAyaasiConectoresC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila: Enganche (Lam - Gat) -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Enganche (Lam - Gat)" />
+
+                <Spinner
+                    android:id="@+id/sp_k13_monoAyaasiEngancheA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_n13_monoAyaasiEngancheB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_q13_monoAyaasiEngancheC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila: Conductor -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conductor" />
+
+                <Spinner
+                    android:id="@+id/sp_k14_monoAyaasiConductorA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_n14_monoAyaasiConductorB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+                <Spinner
+                    android:id="@+id/sp_q14_monoAyaasiConductorC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+        </TableLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

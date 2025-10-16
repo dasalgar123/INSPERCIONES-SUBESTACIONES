@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalZulia">
+
+        <!-- Título principal -->
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE CORRIENTE 34.5 KV \nRC3-11" style="@style/TituloTablaZulia" />
+        </TableRow>
+
+        <!-- Encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaZulia.Peso2" />
+
+            <TextView android:text="Fase R" style="@style/LabelTablaZulia" />
+
+            <TextView android:text="Fase S" style="@style/LabelTablaZulia" />
+
+            <TextView android:text="Fase T" style="@style/LabelTablaZulia" />
+        </TableRow>
+
+        <!-- Estado Físico Equipo -->
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoR"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoS"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoT"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexiones de entrada -->
+        <TableRow>
+            <TextView android:text="Conexiones de entrada"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaR"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaS"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaT"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexionado de salida -->
+        <TableRow>
+            <TextView android:text="Conexionado de salida"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaR"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaS"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaT"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conductores puesta tierra -->
+        <TableRow>
+            <TextView android:text="Conductores puesta tierra"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraR"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraS"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraT"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexiones puesta tierra -->
+        <TableRow>
+            <TextView android:text="Conexiones puesta tierra"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraR"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraS"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraT"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout style="@style/TablaPrincipalZulia">
+
+        <!-- Título principal -->
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE TENSIÓN 34.5 KV \nRC3-11" style="@style/TituloTablaZulia" />
+        </TableRow>
+
+        <!-- Encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaZulia.Peso2" />
+
+            <TextView android:text="Fase R" style="@style/LabelTablaZulia" />
+
+            <TextView android:text="Fase S" style="@style/LabelTablaZulia" />
+
+            <TextView android:text="Fase T" style="@style/LabelTablaZulia" />
+        </TableRow>
+
+        <!-- Estado Físico Equipo -->
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoR_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoS_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerEstadoFisicoEquipoT_Tension"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexiones de entrada -->
+        <TableRow>
+            <TextView android:text="Conexiones de entrada"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaR_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaS_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesEntradaT_Tension"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexionado de salida -->
+        <TableRow>
+            <TextView android:text="Conexionado de salida"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaR_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaS_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionadoSalidaT_Tension"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conductores puesta tierra -->
+        <TableRow>
+            <TextView android:text="Conductores puesta tierra"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraR_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraS_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConductoresPuestaTierraT_Tension"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Conexiones puesta tierra -->
+        <TableRow>
+            <TextView android:text="Conexiones puesta tierra"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraR_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraS_Tension"
+ style="@style/SpinnerEstadoZulia" />
+
+            <Spinner android:id="@+id/spinnerConexionesPuestaTierraT_Tension"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesZulia" />
+
+    <EditText android:id="@+id/editObservaciones" style="@style/CampoObservacionesZulia" />
+
+</LinearLayout>
+

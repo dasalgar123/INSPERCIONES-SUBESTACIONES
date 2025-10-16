@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaReconectadorC63" style="@style/TablaEscobal">
+
+        <TableRow>
+            <TextView android:text="RECONECTADOR 13.8KV RC2-32" style="@style/TituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="CIRCUITO ESC_C63" style="@style/SubtituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaEscobal" />
+            <TextView android:text="ESTADO" style="@style/EncabezadoTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico tanque" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoTanque4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado físico del gabinete" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoGabinete4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerBreakers4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerDisplay4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo del gabinete" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerAseoGabinete4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Op. remota" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerOpRemota4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerPruebaAC4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerPruebaDC4" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/TextoTablaEscobal" />
+            <EditText android:id="@+id/editTextNoManiobras5" android:hint="" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+</LinearLayout>
+

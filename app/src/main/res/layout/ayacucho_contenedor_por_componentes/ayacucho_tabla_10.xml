@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1,2" android:padding="16dp" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="INTERRUPTORES 34.5 KV" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="A 41" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="A 31" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Porcelana" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPorcelanaA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerPorcelanaA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerConectoresA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerConectoresA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Presión de SF6" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPresionA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerPresionA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Borneras" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerBornerasA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerBornerasA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerCableadoA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerCableadoA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Breaker" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerBreakerA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerBreakerA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerIluminacionA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerIluminacionA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerLimpiezaA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerLimpiezaA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Mandos" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerMandosA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerMandosA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Pilotos" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPilotosA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerPilotosA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Sistema mecánico" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerSistemaMecA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerSistemaMecA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Gab. de Control" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerGabControlA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerGabControlA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Aisladores" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerAisladoresA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerAisladoresA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Puesta a tierra" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/spinnerPTierraA41" style="@style/SpinnerAyacucho.Match" />
+                <Spinner android:id="@+id/spinnerPTierraA31" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView android:text="PRESION DE SF6 Y NUMERO DE MANIOBRAS" android:gravity="center" style="@style/TituloSeccionAyacucho" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1,2,3" android:padding="16dp" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="INTERRUPTOR" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="Presión Nominal" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="Presión Leída" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="Num. Maniobras" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="A 41" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="6.0 BARES" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editPresionLeidaA41" android:hint="Leída" android:inputType="numberDecimal" android:gravity="center" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editNumManiobrasA41" android:hint="Num." android:inputType="number" android:gravity="center" style="@style/CampoTablaHorizontalAyacucho" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="A 31" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="6.0 BARES" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editPresionLeidaA31" android:hint="Leída" android:inputType="numberDecimal" android:gravity="center" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/editNumManiobrasA31" android:hint="Num." android:inputType="number" android:gravity="center" style="@style/CampoTablaHorizontalAyacucho" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones9" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

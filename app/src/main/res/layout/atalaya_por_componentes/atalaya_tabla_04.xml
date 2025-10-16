@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaIT84" style="@style/TablaSimpleAtalaya">
+
+        <TableRow>
+            <TextView android:text="INTERRUPTOR DE ENTRADA IT84" android:layout_span="2" style="@style/TituloSeccionAtalaya" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="ELEMENTO" style="@style/TextoTablaSimpleAtalaya.Bold" />
+            <TextView android:text="ESTADO" style="@style/TextoTablaSimpleAtalaya.Bold.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Tanque" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_estadoFisicoTanque_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Gabinete" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_estadoFisicoGabinete_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_breakers_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_display_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo gabinete" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_aseoGabinete_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="OP. Remota" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_opRemota_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_pruebaAC_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_pruebaDC_IT84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/TextoTablaSimpleAtalaya" />
+            <EditText android:id="@+id/editText_noManiobras_IT84" android:inputType="numberDecimal" style="@style/EditTextTablaAtalaya" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

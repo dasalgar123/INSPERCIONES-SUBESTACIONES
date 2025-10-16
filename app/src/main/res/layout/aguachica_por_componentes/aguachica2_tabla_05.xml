@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalAguachica.Padding">
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR \nSERVICIOS AUXILIARES \n13.200/220/127V" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            <TextView android:text="ESTADO" style="@style/TextoTablaHorizontalAguachica.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerConectoresAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Bujes de alta" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerBujesAltaAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cable de potencia" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerCablePotenciaAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Bujes de baja" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerBujesBajaAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerIluminacionAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Puesta a tierra" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerTierraAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAguachica" />
+            <Spinner android:id="@+id/spinnerLimpiezaAux" style="@style/SpinnerAguachica" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones15" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

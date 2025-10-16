@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaSeccionadorST84" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1">
+
+        <TableRow>
+            <TextView android:text="SECCIONADOR ST84" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TituloSeccionAtalaya" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="ELEMENTO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="ESTADO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" style="@style/EncabezadoTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_estadoFisicoEquipo_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_conexionesEntrada_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_conexionadoSalida_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta a tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_conductoresPuestaTierra_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_conexionesPuestaTierra_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Gab. De Control" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_gabDeControl_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Accionamiento" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_accionamiento_ST84" style="@style/SpinnerTablaAtalaya" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones2" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+</LinearLayout>
+

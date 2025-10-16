@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalPamplona">
+
+        <TableRow>
+            <TextView android:text="CARGADOR DE BATERÍAS" style="@style/TituloTablaPamplona.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAseoOptimo" />
+                <RadioButton android:id="@+id/radioAseoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioConexionadoOptimo" />
+                <RadioButton android:id="@+id/radioConexionadoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Alarmas" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAlarmasOptimo" />
+                <RadioButton android:id="@+id/radioAlarmasRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje leído" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editVoltajeLeido" android:hint="Vol. Leido" android:inputType="numberDecimal" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje medido" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editVoltajeMedido" android:hint="Vol. Medido" android:inputType="numberDecimal" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente leída" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editCorrienteLeida" android:hint="Corr. Leida" android:inputType="numberDecimal" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente medida" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editCorrienteMedida" android:hint="Corr. Medida" android:inputType="numberDecimal" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

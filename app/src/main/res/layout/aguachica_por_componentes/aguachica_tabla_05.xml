@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="1,2,3" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="DPS" android:layout_span="4" android:gravity="center" style="@style/TituloSeccionAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="DETALLE" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="FP A1(R)" android:gravity="start" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="FP A1(S)" android:gravity="start" style="@style/TextoTablaHorizontalAguachica" />
+                <TextView android:text="FP A1(T)" android:gravity="start" style="@style/TextoTablaHorizontalAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresFPA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresFPA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresFPA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Porcelana" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaFPA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaFPA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaFPA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Caja agrup." style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerCajaAgrupFPA1R" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaAgrupFPA1S" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerCajaAgrupFPA1T" style="@style/SpinnerAguachica" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="0,1,2,3" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="CONTADORES DE DESCARGA DPS" android:layout_span="4" android:gravity="center" style="@style/TituloSeccionAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="FP A1" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="FASE R" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="FASE S" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="FASE T" android:layout_width="0dp" android:layout_weight="1" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <EditText android:id="@+id/editFpA1" android:layout_width="0dp" android:layout_weight="1" style="@style/CampoTextoTablaAguachica.Center" />
+                <EditText android:id="@+id/editFaseR" android:layout_width="0dp" android:layout_weight="1" style="@style/CampoTextoTablaAguachica.Center" />
+                <EditText android:id="@+id/editFaseS" android:layout_width="0dp" android:layout_weight="1" style="@style/CampoTextoTablaAguachica.Center" />
+                <EditText android:id="@+id/editFaseT" android:layout_width="0dp" android:layout_weight="1" style="@style/CampoTextoTablaAguachica.Center" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

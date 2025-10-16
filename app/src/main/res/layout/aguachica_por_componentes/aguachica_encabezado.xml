@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="PLANILLA DE REGISTRO SUBESTACIÓN AGUACHICA" style="@style/TituloPrincipalAguachica" />
+
+    <TextView android:text="Número de OT" style="@style/LabelCampoAguachica" />
+    <EditText android:id="@+id/editNumeroOT" android:hint="Número de OT" android:inputType="number" style="@style/CampoTextoAguachica" />
+
+    <TextView android:text="Fecha" style="@style/LabelCampoAguachica" />
+    <EditText android:id="@+id/editFecha" android:hint="Fecha" android:inputType="date" style="@style/CampoTextoAguachica" />
+
+    <TextView android:text="Hora" style="@style/LabelCampoAguachica" />
+    <EditText android:id="@+id/editHora" android:hint="Hora" android:inputType="time" style="@style/CampoTextoAguachica" />
+
+    <TextView android:text="Ejecutó" style="@style/LabelCampoAguachica" />
+    <EditText android:id="@+id/editEjecuto" android:hint="Ejecutó" android:inputType="text" style="@style/CampoTextoAguachica" />
+
+    <TextView android:text="Acontiniacion seleccione una de las opciones √ (Buen estado y/o normal), X (Para revisar), P (Pendiente), U (Urgente), N.A(No aplica)" style="@style/TextoInstruccionesAguachica" />
+
+</LinearLayout>
+

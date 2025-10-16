@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Contenedor principal -->
+    <style name="ContenedorFormularioZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!-- ScrollView -->
+    <style name="ScrollViewFormularioZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:paddingBottom">72dp</item>
+    </style>
+
+    <!-- Título principal -->
+    <style name="TituloPrincipalZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">36dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Título de sección -->
+    <style name="TituloSeccionZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label de campo -->
+    <style name="LabelCampoZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Campo de texto -->
+    <style name="CampoTextoZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- Texto de instrucciones -->
+    <style name="TextoInstruccionesZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- TableLayout principal -->
+    <style name="TablaPrincipalZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+    <!-- Título de tabla -->
+    <style name="TituloTablaZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">start</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label de tabla (encabezado) -->
+    <style name="LabelTablaZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">start</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Label de tabla peso 2 -->
+    <style name="LabelTablaZulia.Peso2">
+        <item name="android:layout_weight">2</item>
+    </style>
+
+    <!-- Elemento de tabla (texto normal) -->
+    <style name="ElementoTablaZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Elemento de tabla peso 2 -->
+    <style name="ElementoTablaZulia.Peso2">
+        <item name="android:layout_weight">2</item>
+    </style>
+
+    <!-- Spinner -->
+    <style name="SpinnerEstadoZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+
+    <!-- EditText en tabla -->
+    <style name="CampoTextoTablaZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- EditText con gravity center -->
+    <style name="CampoTextoTablaZulia.Center">
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Label observaciones -->
+    <style name="LabelObservacionesZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:text">OBSERVACIONES</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Campo de observaciones -->
+    <style name="CampoObservacionesZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">150dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:gravity">top|start</item>
+        <item name="android:hint">Escriba sus observaciones aquí...</item>
+        <item name="android:inputType">textMultiLine</item>
+        <item name="android:minLines">5</item>
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- HorizontalScrollView -->
+    <style name="HorizontalScrollZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:scrollbars">horizontal</item>
+    </style>
+
+    <!-- TableLayout en HorizontalScrollView -->
+    <style name="TablaHorizontalZulia">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:stretchColumns">*</item>
+    </style>
+
+    <!-- TextView en tabla horizontal -->
+    <style name="TextoTablaHorizontalZulia">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- TextView en tabla horizontal bold -->
+    <style name="TextoTablaHorizontalZulia.Bold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- EditText en tabla horizontal -->
+    <style name="CampoTablaHorizontalZulia">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:inputType">text</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+    <!-- EditText en tabla horizontal ancho 100dp -->
+    <style name="CampoTablaHorizontalZulia.Ancho100">
+        <item name="android:layout_width">100dp</item>
+    </style>
+
+    <!-- Tabla de nivel de aceite -->
+    <style name="TablaNivelAceiteZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:stretchColumns">1,2,3,4</item>
+    </style>
+
+    <!-- TableRow nivel aceite gris -->
+    <style name="TableRowNivelAceiteZulia">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">#CCCCCC</item>
+    </style>
+
+    <!-- TableRow nivel aceite blanco -->
+    <style name="TableRowNivelAceiteZulia.Blanco">
+        <item name="android:background">#F0F0F0</item>
+    </style>
+
+    <!-- Texto nivel aceite -->
+    <style name="TextoNivelAceiteZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- RadioGroup nivel aceite -->
+    <style name="RadioGroupNivelAceiteZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_span">3</item>
+        <item name="android:layout_weight">3</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <!-- RadioButton nivel aceite -->
+    <style name="RadioButtonNivelAceiteZulia">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:text"></item>
+    </style>
+
+    <!-- Botón principal -->
+    <style name="BotonPrincipalZulia">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">32dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <!-- ImageView firma -->
+    <style name="ImagenFirmaZulia">
+        <item name="android:layout_width">200dp</item>
+        <item name="android:layout_height">200dp</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">#CCCCCC</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+
+</resources>
+

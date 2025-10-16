@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contenido de ls_mata_tabla05.xml con estilos aplicados -->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO 6 --- CORTA CIRCUITO ENTRADA TRAFO CC"
+            android:gravity="center"
+            android:textStyle="bold"/>
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2,3">
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="ELEMENTO" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE A" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE B" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE C" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Estado físico equipo" />
+                <Spinner
+                    android:id="@+id/sp_ad17_monoTrafoEstadoA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_ag17_monoTrafoEstadoB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_aj17_monoTrafoEstadoC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Aisladores" />
+                <Spinner
+                    android:id="@+id/sp_ad18_monoTrafoAisladoresA"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_ag18_monoTrafoAisladoresB"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_aj18_monoTrafoAisladoresC"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Repite el patrón para las demás filas -->
+
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conectores" />
+                <Spinner android:id="@+id/sp_ad19_monoTrafoConectoresA" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_ag19_monoTrafoConectoresB" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_aj19_monoTrafoConectoresC" style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Enganche (Lam - Gat)" />
+                <Spinner android:id="@+id/sp_ad20_monoTrafoEngancheA" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_ag20_monoTrafoEngancheB" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_aj20_monoTrafoEngancheC" style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conductor" />
+                <Spinner android:id="@+id/sp_ad21_monoTrafoconductorA" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_ag21_monoTrafoconductorB" style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner android:id="@+id/sp_aj21_monoTrafoconductorC" style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+        </TableLayout>
+
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

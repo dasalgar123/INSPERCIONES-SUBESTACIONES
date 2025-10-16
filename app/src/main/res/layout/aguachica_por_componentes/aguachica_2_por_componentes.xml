@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView style="@style/ScrollViewFormularioAguachica" tools:ignore="MissingConstraints">
+        <LinearLayout style="@style/ContenedorFormularioAguachica">
+
+            <include layout="@layout/aguachica2_tabla_01" />
+            <include layout="@layout/aguachica2_tabla_02" />
+            <include layout="@layout/aguachica2_tabla_03" />
+            <include layout="@layout/aguachica2_tabla_04" />
+            <include layout="@layout/aguachica2_tabla_05" />
+            <include layout="@layout/aguachica2_tabla_06" />
+            <include layout="@layout/aguachica2_tabla_07" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
+

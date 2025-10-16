@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <TableRow>
+            <TextView android:text="TRAMPA DE ACEITE" android:layout_span="2" style="@style/TituloTabla" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTabla"/>
+            <TextView android:text="ESTADO" style="@style/LabelTabla"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico externo" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoFisicoExternoAceite" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico interno" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerEstadoFisicoInternoAceite" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tubo desagüe" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerTuboDesagueAceite" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerLimpiezaAceite" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+    </TableLayout>
+
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <TableRow>
+            <TextView android:text="INSTALACIONES GENERALES" android:layout_span="2" style="@style/TituloTabla" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTabla"/>
+            <TextView android:text="ESTADO" style="@style/LabelTabla"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo Maleza" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerAseoMaleza" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerMaleza" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cerramiento" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerCerramiento" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerIluminacion" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelCampo" />
+
+    <EditText android:id="@+id/editObservaciones4" style="@style/CampoObservaciones" />
+
+</LinearLayout>
+

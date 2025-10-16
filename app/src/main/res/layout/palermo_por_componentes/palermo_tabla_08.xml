@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- CARGADOR DE BATERÍA -->
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+
+        <TableRow>
+            <TextView android:text="CARGADOR DE BATERÍA" style="@style/TituloTablaPalermo.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoEncabezadoPalermo" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoPalermo.Centro" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoPalermo.Centro" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioAseoOptimo" />
+                <RadioButton android:id="@+id/radioAseoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioConexionadoOptimoBattery" />
+                <RadioButton android:id="@+id/radioConexionadoRegularBattery" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Alarmas" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioAlarmasOptimoBattery" />
+                <RadioButton android:id="@+id/radioAlarmasRegularBattery" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoEncabezadoPalermo" />
+            <TextView android:text="Optimas" style="@style/TextoEncabezadoPalermo.Centro" />
+            <TextView android:text="Fuera Serv" style="@style/TextoEncabezadoPalermo.Centro" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Medida tensión" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioMedidastensionOptimas" />
+                <RadioButton android:id="@+id/radioMedidastensionFueraServ" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje leído" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editVoltajeleido" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Voltaje leído." android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Medido" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editVoltajeMedido" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Voltaje Medido." android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente leída" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editCorrienteleida" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Corriente leída" android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente medida" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editCorrientemedida" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Corriente medida" android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPalermo" />
+    <EditText android:id="@+id/editObservaciones6" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPalermo" />
+
+    <!-- CUARTO BANCO DE BATERÍA -->
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+
+        <TableRow>
+            <TextView android:text="CUARTO BANCO DE BATERÍA" style="@style/TituloTablaPalermo.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoEncabezadoPalermo" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoPalermo.Centro" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoPalermo.Centro" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioIluminationOptimo" />
+                <RadioButton android:id="@+id/radioIluminationRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioAseoOptimoBattery" />
+                <RadioButton android:id="@+id/radioAseoRegularBattery" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoEncabezadoPalermo" />
+            <TextView android:text="Normal" style="@style/TextoEncabezadoPalermo.Centro" />
+            <TextView android:text="Bajo" style="@style/TextoEncabezadoPalermo.Centro" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de agua" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioNivelAguaNormal" />
+                <RadioButton android:id="@+id/radioNivelAguaBajo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoEncabezadoPalermo" />
+            <TextView android:text="Sí" style="@style/TextoEncabezadoPalermo.Centro" />
+            <TextView android:text="No" style="@style/TextoEncabezadoPalermo.Centro" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sulfato bornes" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioSulfatoBornesSi" />
+                <RadioButton android:id="@+id/radioSulfatoBornesNo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cargador Baterías" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup style="@style/RadioGroupPalermo">
+                <RadioButton android:id="@+id/radioCargadorbateriaSi" />
+                <RadioButton android:id="@+id/radioCargadorbateriaNo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Banco Bat." android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editVoltajeBancoBat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Voltaje Banco Bat." android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extractor" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editExtractor" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Extractor" android:inputType="numberDecimal" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPalermo" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPalermo" />
+
+</LinearLayout>
+

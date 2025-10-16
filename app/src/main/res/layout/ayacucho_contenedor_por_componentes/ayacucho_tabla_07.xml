@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="1,2,3,4,5,6" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="TRANSFORMADOR" android:layout_span="2" android:gravity="start" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="TEMPERATURAS" android:layout_span="3" android:gravity="start" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="Color Sílica Gel" android:layout_span="2" android:gravity="start" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="CONMUTADOR" android:layout_span="2" android:gravity="start" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="115/34.5 KV;\n10/13 MVA;\nSIEMENS" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="ACEITE" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="AT" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="BT" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="Trafo" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="Comm." style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="Posición" style="@style/TextoTablaHorizontalAyacucho" />
+                <TextView android:text="No. Man." style="@style/TextoTablaHorizontalAyacucho" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="" style="@style/TextoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_temp_aceite" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_temp_at" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_temp_bt" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_silica_trafo" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_silica_comm" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_conmutador_pos" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+                <EditText android:id="@+id/et_conmutador_man" android:inputType="text" style="@style/CampoTablaHorizontalAyacucho" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TableLayout android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4" style="@style/TablaPrincipalAyacucho">
+        <TableRow android:background="#CCCCCC">
+            <TextView android:text="CUBA" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="20°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="25°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="80°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+        </TableRow>
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioNivel20" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioNivel25" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioNivel80" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4" style="@style/TablaPrincipalAyacucho">
+        <TableRow android:background="#CCCCCC">
+            <TextView android:text="OLTC" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="20°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="25°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="80°C" android:gravity="center" android:textSize="14sp" style="@style/LabelTablaAyacucho.Bold.Center" />
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+        </TableRow>
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioOLTC20" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioOLTC25" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioOLTC80" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/LabelTablaAyacucho" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones6" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

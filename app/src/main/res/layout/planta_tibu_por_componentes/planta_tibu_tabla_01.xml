@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="INTERRUPTORES DE 115 KV" style="@style/TituloSeccionTibu" />
+
+    <TableLayout style="@style/TablaPrincipalTibu">
+
+        <TableRow>
+            <TextView android:text="INTERRUPTORES" android:layout_weight="1" style="@style/TituloTablaTibu" />
+            <TextView android:text=" IL 480   " android:layout_weight="1" style="@style/TituloTablaTibu" />
+            <TextView android:text=" IL 432  " android:layout_weight="1" style="@style/TituloTablaTibu" />
+            <TextView android:text=" IT 442  " android:layout_weight="1" style="@style/TituloTablaTibu" />
+            <TextView android:text=" IT 452  " android:layout_weight="1" style="@style/TituloTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Porcelana" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerPorcelanaIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPorcelanaIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPorcelanaIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPorcelanaIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerConectoresIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerConectoresIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerConectoresIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerConectoresIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Presion de SF6" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerSF6IL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerSF6IL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerSF6IT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerSF6IT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Borneras" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerBornerasIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBornerasIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBornerasIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBornerasIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerCableadoIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerCableadoIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerCableadoIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerCableadoIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerBreakerIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBreakerIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBreakerIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerBreakerIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerIluminacionIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerIluminacionIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerIluminacionIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerIluminacionIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerLimpiezaIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerLimpiezaIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerLimpiezaIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerLimpiezaIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Mandos" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerMandosIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMandosIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMandosIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMandosIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Pilotos" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerPilotosIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPilotosIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPilotosIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerPilotosIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sistema mecánico" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerMecanicoIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMecanicoIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMecanicoIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerMecanicoIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Gab. Control" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerGabControlIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerGabControlIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerGabControlIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerGabControlIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aisladores" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerAisladoresIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerAisladoresIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerAisladoresIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerAisladoresIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Puesta a tierra" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerTierraIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerTierraIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerTierraIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerTierraIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="DPS" style="@style/LabelTablaTibu" />
+            <Spinner android:id="@+id/spinnerDPSIL480" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerDPSIL432" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerDPSIT442" style="@style/ElementoTablaTibu" />
+            <Spinner android:id="@+id/spinnerDPSIT452" style="@style/ElementoTablaTibu" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

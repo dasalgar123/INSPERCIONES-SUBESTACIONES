@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="Cargo" style="@style/LabelCampoPamplona" />
+    <EditText android:id="@+id/editCargo" android:hint="Cargo" style="@style/CampoTextoPamplona" />
+
+    <TextView android:text="OBSERVACIONES GENERALES Y/O LOCATIVAS" style="@style/LabelCampoPamplona" />
+    <EditText android:id="@+id/editObservaciones9" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+    <Button android:id="@+id/btnFirmar" android:text="FIRMAR" style="@style/BotonPrincipalPamplona" />
+
+    <ImageView android:id="@+id/imageViewFirma" style="@style/ImagenFirmaPamplona" />
+
+    <Button android:id="@+id/btnGuardar" android:text="GUARDAR" style="@style/BotonPrincipalPamplona" />
+
+</LinearLayout>
+

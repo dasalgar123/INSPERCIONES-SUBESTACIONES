@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- CUARTO PLANTA DE EMERGENCIA -->
+    <TableLayout style="@style/TablaPrincipalPamplona">
+
+        <TableRow>
+            <TextView android:text="CUARTO PLANTA DE EMERGENCIA" style="@style/TituloTablaPamplona.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Normal" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Bajo" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de aceite" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioNivelAceiteNormalPE" />
+                <RadioButton android:id="@+id/radioNivelAceiteBajoPE" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de agua" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioNivelAguaNormalPE" />
+                <RadioButton android:id="@+id/radioNivelAguaBajoPE" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de combustible" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioCombustibleNormalPE" />
+                <RadioButton android:id="@+id/radioCombustibleBajoPE" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioIluminacionOptimoPE" />
+                <RadioButton android:id="@+id/radioIluminacionRegularPE" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAseoOptimoPE" />
+                <RadioButton android:id="@+id/radioAseoRegularPE" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Volt batería (Vdc)" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editVoltBateriaPE" android:hint="Volt" android:inputType="text" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Horas trabajo" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editHorasTrabajoPE" android:hint="Horas Trabajo" android:inputType="text" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones8" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

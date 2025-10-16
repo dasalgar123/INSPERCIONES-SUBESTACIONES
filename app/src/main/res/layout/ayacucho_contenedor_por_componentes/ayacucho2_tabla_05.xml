@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="CUARTO BANCO DE BATERÍA" android:gravity="center" android:padding="8dp" style="@style/TituloSeccionAyacucho" />
+
+    <TableLayout style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Óptimo" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Regular" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Iluminación" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioIluminacionOptimoBanco" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioIluminacionRegularBanco" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Aseo" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAseoOptimoBanco" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAseoRegularBanco" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Normal" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Bajo" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Nivel de agua" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioAguaNormalBanco" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioAguaBajoBanco" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Ítem" android:padding="8dp" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="Sí" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="No" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Sulfato bornes" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioSulfatoSi" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioSulfatoNo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Cargador de Baterías" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <RadioGroup style="@style/RadioGroupNivelAyacucho">
+                <RadioButton android:id="@+id/radioCargadorSi" style="@style/RadioButtonNivelAyacucho" />
+                <RadioButton android:id="@+id/radioCargadorNo" style="@style/RadioButtonNivelAyacucho" />
+            </RadioGroup>
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Voltaje Cargador" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <EditText android:id="@+id/editVoltajeCargador" android:hint="Voltaje" android:inputType="numberDecimal" style="@style/CampoTextoTablaAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="Extractor" android:padding="8dp" style="@style/LabelTablaAyacucho" />
+            <EditText android:id="@+id/editExtractor" android:hint="Extractor" android:inputType="text" style="@style/CampoTextoTablaAyacucho" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones15" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

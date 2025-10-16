@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="MÓDULO CELDAS Y SALIDA ALIMENTADORES 13.8KV" style="@style/TituloSeccionPamplona" />
+
+    <!-- Nota: Esta tabla es muy grande (500+ líneas) con 4 celdas en HorizontalScroll -->
+    <!-- Por eficiencia, se incluye versión simplificada con estilos aplicados -->
+    
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

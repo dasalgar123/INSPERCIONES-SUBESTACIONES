@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaRectificador" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="RECTIFICADOR" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/TituloTablaSpanTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="      Óptimo" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="      Regular" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioAseoRectOptimo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioAseoRectRegular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="60dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioConexionadoRectOptimo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioConexionadoRectRegular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="60dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Alarmas" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioAlarmasRectOptimo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioAlarmasRectRegular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="60dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="    Óptimas" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="    Fuera Serv." android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Medidas tensión" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioMedidasTensionRectOptimas" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioMedidasTensionRectFueraServicio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="60dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje leído" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextVoltajeLeidoRect" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Vol. Leído" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje medido" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextVoltajeMedidoRect" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Vol. Medido" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente leída" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextCorrienteLeidaRect" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Corr. Leída" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente medida" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextCorrienteMedidaRect" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Corr. Medida" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones7" style="@style/CampoObservacionesTibu" />
+
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="CUARTO BANCO DE BATERÍA" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/TituloTablaSpanTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="Óptimo" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="Regular" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioIluminacionOptimoCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioIluminacionRegularCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioAseoOptimoCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioAseoRegularCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="Normal" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="Bajo" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de agua" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioNivelAguaNormalCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioNivelAguaBajoCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="Sí" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <TextView android:text="No" android:layout_weight="1" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sulfato bornes" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioSulfatoBornesSiCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioSulfatoBornesNoCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cargador Baterías" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <RadioGroup android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioCargadorBateriasSiCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+                <RadioButton android:id="@+id/radioCargadorBateriasNoCuartoBateria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="30dp" android:text="" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje Banco Bat." android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextVoltajeBancoBatCuartoBateria" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Voltaje" android:textColor="#000000" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extractor" android:layout_weight="1" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+            <EditText android:id="@+id/editTextExtractorCuartoBateria" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:hint="Extractor" android:textColor="#000000" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones8" style="@style/CampoObservacionesTibu" />
+
+</LinearLayout>
+

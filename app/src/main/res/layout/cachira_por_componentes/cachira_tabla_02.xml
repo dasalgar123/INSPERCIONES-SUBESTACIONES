@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="TRANSFORMADOR" style="@style/TituloTabla" />
+
+    <TextView android:text="34.5 KV RC3-16" style="@style/SubtituloTabla" />
+
+    <TableLayout style="@style/TablaPrincipal">
+
+        <!-- Encabezado Temperaturas -->
+        <TableRow>
+            <TextView android:text="TEMPERATURAS" android:layout_span="2" style="@style/EncabezadoSeccionTabla"/>
+        </TableRow>
+
+        <!-- Fila Aceite / Devanado -->
+        <TableRow>
+            <TextView android:text="ACEITE" style="@style/ElementoTabla"/>
+            <EditText android:id="@+id/editTextAceite" style="@style/CampoTextoTabla"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="DEVANADO" style="@style/ElementoTabla"/>
+            <EditText android:id="@+id/editTextDevanado" style="@style/CampoTextoTabla"/>
+        </TableRow>
+
+        <!-- Fila Silica Gel / Posición Conmutador -->
+        <TableRow>
+            <TextView android:text="SILICA GEL" style="@style/ElementoTabla"/>
+            <Spinner android:id="@+id/spinnerSilicaGel" style="@style/SpinnerEstado"/>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="POSICIÓN CONMUTADOR" style="@style/ElementoTabla"/>
+            <EditText android:id="@+id/editTextPosicionConmutador" style="@style/CampoTextoTabla"/>
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout style="@style/TablaNivelAceite">
+
+        <TableRow android:background="#CCCCCC" style="@style/TableRowNivelAceite">
+
+            <TextView android:text="Nivel de Aceite" style="@style/TextoNivelAceite"/>
+
+            <TextView android:text="20" style="@style/TextoNivelAceite"/>
+
+            <TextView android:text="25" style="@style/TextoNivelAceite"/>
+
+            <TextView android:text="80" style="@style/TextoNivelAceite"/>
+
+            <TextView android:text="" style="@style/TextoNivelAceite" />
+
+        </TableRow>
+
+        <TableRow android:background="#F0F0F0" style="@style/TableRowNivelAceite"> 
+            <TextView android:text="" style="@style/TextoNivelAceite" />
+
+            <RadioGroup android:id="@+id/radioGroupNivelAceite" android:layout_span="3" style="@style/RadioGroupNivelAceite">
+
+                <RadioButton android:id="@+id/radioNivel20" style="@style/RadioButtonNivel"/>
+
+                <RadioButton android:id="@+id/radioNivel25" style="@style/RadioButtonNivel"/>
+
+                <RadioButton android:id="@+id/radioNivel80" style="@style/RadioButtonNivel"/>
+
+            </RadioGroup>
+
+            <TextView android:text="" style="@style/TextoNivelAceite" />
+
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelCampo" />
+
+    <EditText android:id="@+id/editObservaciones2" style="@style/CampoObservaciones" />
+
+</LinearLayout>
+

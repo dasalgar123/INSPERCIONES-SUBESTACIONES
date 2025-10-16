@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout        style="@style/Lamata_ContenedorVertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PLANILLA DE REGISTRO SUBESTACIÓN LA MATA"
+            android:textAppearance="@style/TextAppearance.AppCompat.Title" />
+
+        <TextView
+            style="@style/Lamata_EtiquetaFormulario"
+            android:layout_marginTop="24dp"
+            android:text="Número de OT" />
+
+        <EditText
+            android:id="@+id/editNumeroOT"
+            style="@style/Lamata_CampoAutomatico"
+            android:hint="Se llenará automáticamente" />
+
+        <TextView
+            style="@style/Lamata_EtiquetaFormulario"
+            android:text="Subestación" />
+
+        <EditText
+            android:id="@+id/editSubestacion"
+            style="@style/Lamata_CampoAutomatico"
+            android:hint="LA MATA (automático)" />
+
+        <TextView
+            style="@style/Lamata_EtiquetaFormulario"
+            android:text="Fecha" />
+
+        <EditText
+            android:id="@+id/editFecha"
+            style="@style/Lamata_CampoAutomatico"
+            android:hint="Fecha del sistema (automática)"
+            android:inputType="date" />
+
+        <TextView
+            style="@style/Lamata_EtiquetaFormulario"
+            android:text="Hora" />
+
+        <EditText
+            android:id="@+id/editHora"
+            style="@style/Lamata_CampoAutomatico"
+            android:hint="Hora del sistema (automática)"
+            android:inputType="time" />
+
+        <TextView
+            style="@style/Lamata_EtiquetaFormulario"
+            android:text="Ejecutó" />
+
+        <EditText
+            android:id="@+id/editEjecuto"
+            style="@style/Lamata_CampoAutomatico"
+            android:hint="Usuario que inició sesión (automático)"
+            android:inputType="text" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

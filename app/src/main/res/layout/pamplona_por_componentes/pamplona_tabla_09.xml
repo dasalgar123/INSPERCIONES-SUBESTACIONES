@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- PATIO -->
+    <TableLayout style="@style/TablaPrincipalPamplona">
+
+        <TableRow>
+            <TextView android:text="PATIO" style="@style/TituloTablaPamplona.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioIluminacionOptimoPatio" />
+                <RadioButton android:id="@+id/radioIluminacionRegularPatio" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Sí" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="No" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Lum. defectuosas" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioLumDefectuosasSi" />
+                <RadioButton android:id="@+id/radioLumDefectuosasNo" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAseoOptimoPatio" />
+                <RadioButton android:id="@+id/radioAseoRegularPatio" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Escaza" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Abund." style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioMalezaEscaza" />
+                <RadioButton android:id="@+id/radioMalezaAbundante" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Mal Est." style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tapas Cárcamos" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioTapasOptimo" />
+                <RadioButton android:id="@+id/radioTapasMalEstado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extintores" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioExtintoresOptimo" />
+                <RadioButton android:id="@+id/radioExtintoresMalEstado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Ahuyentador roedores" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAhuyentadorOptimo" />
+                <RadioButton android:id="@+id/radioAhuyentadorMalEstado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Acceso Principal" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAccesoPrincipalOptimo" />
+                <RadioButton android:id="@+id/radioAccesoPrincipalMalEstado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Candado" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioCandadoOptimo" />
+                <RadioButton android:id="@+id/radioCandadoMalEstado" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 13.8KV" style="@style/TituloSeccionPalermo" />
+
+    <TextView android:text="MÓDULO CELDAS Y SALIDA ALIMENTADORES 13.8KV" style="@style/TituloSeccionPalermo" />
+
+    <ScrollView style="@style/HorizontalScrollPalermo">
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <TableLayout style="@style/TablaHorizontalPalermo">
+
+                <TableRow>
+                    <TextView android:text="CELDAS" style="@style/TextoTablaHorizontalPalermo.Bold" />
+                    <TextView android:text="PALCPPAL" style="@style/TextoTablaHorizontalPalermo" />
+                    <TextView android:text="PALCCHIN" style="@style/TextoTablaHorizontalPalermo" />
+                    <TextView android:text="PALCBOCH" style="@style/TextoTablaHorizontalPalermo" />
+                    <TextView android:text="PALCDONJ" style="@style/TextoTablaHorizontalPalermo" />
+                    <TextView android:text="PALCRAGON" style="@style/TextoTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Breaker" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerBreakerPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerBreakerPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerBreakerPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerBreakerPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerBreakerPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Iluminación celdas" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerIluminacioncelPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerIluminacioncelPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerIluminacioncelPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerIluminacioncelPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerIluminacioncelPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Resortes" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerResortesPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerResortesPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerResortesPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerResortesPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerResortesPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Ruidos" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerRuidosPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerRuidosPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerRuidosPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerRuidosPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerRuidosPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Pilotos" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerPilotosPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerPilotosPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerPilotosPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerPilotosPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerPilotosPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerLimpiezaPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerLimpiezaPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerLimpiezaPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerLimpiezaPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerLimpiezaPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="DPS línea" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerDPSPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerDPSPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerDPSPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerDPSPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerDPSPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Conectores Cuchillas\nSeccionadoras" style="@style/TextoTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerConectoresPalcppal" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerConectoresPalcchin" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerConectoresPalcboch" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerConectoresPalcdonj" style="@style/SpinnerTablaHorizontalPalermo" />
+                    <Spinner android:id="@+id/spinnerConectoresPalcragon" style="@style/SpinnerTablaHorizontalPalermo" />
+                </TableRow>
+
+            </TableLayout>
+
+        </HorizontalScrollView>
+    </ScrollView>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPalermo" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPalermo" />
+
+    <!-- Reconectador Celda Bochalema -->
+    <TableLayout style="@style/TablaPrincipalPalermo">
+
+        <TableRow>
+            <TextView android:text="RECONCETADOR CELDA BOCHALEMA 13,8 KV" style="@style/TituloTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaPalermo" />
+            <TextView android:text="ESTADO" style="@style/LabelTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Tanque" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerTanqueBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Gabinete" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerGabineteBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerBreakersBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerDisplayBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo Gabinete" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerAseoBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="OP. Remota" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerOpRemotaBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPruebaAcBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPruebaDcBochalema" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. Maniobras" style="@style/ElementoTablaPalermo" />
+            <EditText android:id="@+id/editTextNoManiobrasBochalema" android:inputType="numberDecimal" style="@style/CampoTextoTablaPalermo" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- Reconectador Celda La Donjuana -->
+    <TableLayout style="@style/TablaPrincipalPalermo">
+
+        <TableRow>
+            <TextView android:text="RECONECTADOR CELDA LA DONJUANA 13,8 KV" style="@style/TituloTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaPalermo" />
+            <TextView android:text="ESTADO" style="@style/LabelTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Tanque" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerTanqueDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Gabinete" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerGabineteDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breakers" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerBreakersDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Display" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerDisplayDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo Gabinete" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerAseoGabineteDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="OP. Remota" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerOpRemotaDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de AC" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPruebaAcDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Prueba de DC" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPruebaDcDonjuana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. Maniobras" style="@style/ElementoTablaPalermo" />
+            <EditText android:id="@+id/editTextNoManiobrasDonjuana" android:inputType="numberDecimal" style="@style/CampoTextoTablaPalermo" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPalermo" />
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPalermo" />
+
+</LinearLayout>
+

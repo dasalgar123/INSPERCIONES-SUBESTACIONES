@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+
+        <LinearLayout style="@style/Lamata_ContenedorVertical">
+            <TextView
+                style="@style/Lamata_TituloSeccionObservaciones"
+                android:text="OBSERVACIONES  NIVEL 34.5KV " />
+            <EditText
+                android:id="@+id/edit_am16_Observaciones_tabla_345"
+                style="@style/Lamata_EditTextObservaciones"
+                />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

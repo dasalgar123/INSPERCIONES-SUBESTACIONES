@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO 8 --- RANSFORMADOR DE CORRIENTE TI RC3-13"
+            android:gravity="center"
+            android:textStyle="bold"/>
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2">
+
+            <!-- Fila de Encabezados -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="ELEMENTO" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE A" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE b" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="FASE A" />
+            </TableRow>
+
+            <!-- Fila 1: Tanque Reconectador -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Conectores" />
+                <Spinner
+                    android:id="@+id/sp_i34_Conectoresr"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n34_Conectores"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_s34_Conectores"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila 2: Conectores y bujes de entrada -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Porcelana" />
+                <!-- CORREGIDO: ID a camelCase -->
+                <Spinner
+                    android:id="@+id/sp_i35_Porcelana"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n35_Porcelana"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_s35_Porcelana"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila 3: Conectores y bujes de salida -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Limpieza" />
+                <Spinner
+                    android:id="@+id/sp_i36_Limpieza"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n36_Limpieza"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_s36_Limpieza"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila 4: DPS salida Reconectador -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Cableado" />
+                <Spinner
+                    android:id="@+id/sp_i37_Cableado"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n37_Cableado"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_s37_Cableado"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila 5: Sistema de puesta a tierra -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Puesta tierra" />
+                <Spinner
+                    android:id="@+id/sp_i38_Puestatierra"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_n38_Puestatierra"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_s38_Puestatierra"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

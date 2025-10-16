@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+        <TableLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="8dp">
+
+            <TableRow>
+                <TextView android:layout_column="0" android:text="Estado" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:layout_span="2" android:text="Seccionadores" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:layout_span="2" android:text="Trafo. Corriente" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Trafo. \nTensión" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="" />
+                <TextView android:text="SL G11" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="SB G11" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="OT 11" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="G11" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="OT 11" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Conectores" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerConectoresSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Porcelana" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerPorcelanaSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Mecanismo" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerMecanismoSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerMecanismoSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerMecanismoOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerMecanismoG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerMecanismoOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Accionamiento" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerAccionamientoSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAccionamientoSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAccionamientoOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAccionamientoG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAccionamientoOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Gab. Control" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerGabControlSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerGabControlSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerGabControlOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerGabControlG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerGabControlOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Aisladores" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerAisladoresSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAisladoresSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAisladoresOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAisladoresG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAisladoresOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Puesta a tierra" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerPuestaTierraSLG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraSBG11" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraOT11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraG11Corr" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraOT11Tens" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones6" style="@style/CampoObservacionesTibu" />
+
+</LinearLayout>
+

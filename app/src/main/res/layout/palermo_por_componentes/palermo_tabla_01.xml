@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout style="@style/TablaPrincipalPalermo">
+
+        <TableRow>
+            <TextView android:text="INRERRUPTOR IPAL 01" style="@style/TituloTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaPalermo" />
+            <TextView android:text="ESTADO" style="@style/LabelTablaPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Porcelana" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPorcelana" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conectores" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerConectores" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Manómetro de SF6" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerManometro" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Borneras" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerBorneras" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Cableado" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerCableado" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Breaker" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerBreaker" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerIluminacion" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Presión de SF6" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPresionSF6" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Limpieza" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerLimpieza" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Mandos" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerMandos" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Pilotos" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPilotos" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sistema mecánico" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerStmaMecanico" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Gab. Control" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerGabControl" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Puesta a tierra" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerPuestatierra" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Operación" style="@style/ElementoTablaPalermo" />
+            <Spinner android:id="@+id/spinnerOperacion" style="@style/SpinnerEstadoPalermo" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="No. maniobras" style="@style/ElementoTablaPalermo" />
+            <EditText android:id="@+id/editTextnoManiobras" android:inputType="numberDecimal" style="@style/CampoTextoTablaPalermo" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

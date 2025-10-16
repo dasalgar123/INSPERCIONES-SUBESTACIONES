@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaPlantaEmergencia" android:layout_marginTop="16dp" android:stretchColumns="*" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TableRow>
+            <TextView android:layout_span="3" android:text="PLANTA EMERGENCIA SERV. AUXILIARES" android:gravity="center" android:padding="8dp" android:textColor="#000000" android:textSize="16sp" android:textStyle="bold" style="@style/TituloTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+            <TextView android:text="Normal" android:gravity="center" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+            <TextView android:text="Bajo" android:gravity="center" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de aceite" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupAceite" android:layout_span="2" android:orientation="horizontal" android:gravity="center" style="@style/RadioGroupEscobal">
+                <RadioButton android:id="@+id/radioAceiteNormal" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioAceiteBajo" style="@style/RadioButtonEscobal.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de agua" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupAgua" android:layout_span="2" android:orientation="horizontal" android:gravity="center" style="@style/RadioGroupEscobal">
+                <RadioButton android:id="@+id/radioAguaNormal" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioAguaBajo" style="@style/RadioButtonEscobal.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Nivel de combustible" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupCombustible" android:layout_span="2" android:orientation="horizontal" android:gravity="center" style="@style/RadioGroupEscobal">
+                <RadioButton android:id="@+id/radioCombustibleNormal" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioCombustibleBajo" style="@style/RadioButtonEscobal.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+            <TextView android:text="Óptimo" android:gravity="center" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+            <TextView android:text="Regular" android:gravity="center" android:padding="8dp" android:textColor="#000000" style="@style/TextoTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupIluminacion2" android:layout_span="2" android:orientation="horizontal" android:gravity="center" style="@style/RadioGroupEscobal">
+                <RadioButton android:id="@+id/radioIluminacionOptimo2" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioIluminacionRegular2" style="@style/RadioButtonEscobal.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <RadioGroup android:id="@+id/radioGroupAseo3" android:layout_span="2" android:orientation="horizontal" android:gravity="center" style="@style/RadioGroupEscobal">
+                <RadioButton android:id="@+id/radioAseoOptimo3" style="@style/RadioButtonEscobal" />
+                <RadioButton android:id="@+id/radioAseoRegular3" style="@style/RadioButtonEscobal.Espaciado" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Volt batería (Vdc)" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <EditText android:id="@+id/editTextVoltBateria" android:layout_weight="1" android:hint="Voltaje" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Horas de trabajo" android:textColor="#000000" android:padding="8dp" style="@style/TextoTablaEscobal" />
+            <EditText android:id="@+id/editTextHorasTrabajo" android:layout_weight="1" android:hint="Horas trabajo" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+</LinearLayout>
+

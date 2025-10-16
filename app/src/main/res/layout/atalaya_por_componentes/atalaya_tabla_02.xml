@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaTransformadoresTencion" style="@style/TablaAtalaya">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADORES DE TENCION TI-IT84" style="@style/TituloTablaAtalaya" />
+        </TableRow>
+
+        <TableRow android:background="#DDDDDD">
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="Fase R" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="Fase S" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="Fase T" style="@style/EncabezadoTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" style="@style/TextoTablaAtalaya" />
+            <Spinner android:id="@+id/Spinner_estadoFisicoR2" />
+            <Spinner android:id="@+id/Spinner_estadoFisicoS2" />
+            <Spinner android:id="@+id/Spinner_estadoFisicoT2" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" style="@style/TextoTablaAtalaya" />
+            <Spinner android:id="@+id/Spinner_conEntradaR2" />
+            <Spinner android:id="@+id/Spinner_conEntradaS2" />
+            <Spinner android:id="@+id/Spinner_conEntradaT2" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" style="@style/TextoTablaAtalaya" />
+            <Spinner android:id="@+id/Spinner_conSalidaR2" />
+            <Spinner android:id="@+id/Spinner_conSalidaS2" />
+            <Spinner android:id="@+id/Spinner_conSalidaT2" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta tierra" style="@style/TextoTablaAtalaya" />
+            <Spinner android:id="@+id/Spinner_conductoresR2" />
+            <Spinner android:id="@+id/Spinner_conductoresS2" />
+            <Spinner android:id="@+id/Spinner_conductoresT2" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conex. puesta tierra" style="@style/TextoTablaAtalaya" />
+            <Spinner android:id="@+id/Spinner_conexionR2" />
+            <Spinner android:id="@+id/Spinner_conexionS2" />
+            <Spinner android:id="@+id/Spinner_conexionT2" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

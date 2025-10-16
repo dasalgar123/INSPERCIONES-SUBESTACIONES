@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 13.8 KV" style="@style/TituloSeccionTibu" />
+    <TextView android:text="MODULO CELDAS Y SALIDA ALIMENTADORES 13.8KV" style="@style/TituloSeccionTibu" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+        <TableLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:padding="8dp" android:shrinkColumns="1" android:stretchColumns="1">
+
+            <TableRow>
+                <TextView android:text="CELDAS" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="MOD 1" android:gravity="start" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Reles de protección" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerRelesProteccion" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Equipos de medida" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerEquiposMedida" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Mandos" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerMandos" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Señalizaciones" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerSenializaciones" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Borneras" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerBorneras" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Cableado" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerCableado" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Cables de potencia" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerCablesPotencia" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Aisladores Cuchillas Seccionadras" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerAisladoresCuchillas" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Breaker" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerBreaker" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Iluminación celdas" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerIluminacionCeldas" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Resortes" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerResortes" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Ruidos" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerRuidos" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Pilotos" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerPilotos" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Limpieza" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerLimpieza" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Dps línea" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerDpsLinea" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Conectores Cuchillas Seccionadras" android:padding="8dp" android:textColor="#000000" />
+                <Spinner android:id="@+id/spinnerConectoresCuchillas" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+</LinearLayout>
+

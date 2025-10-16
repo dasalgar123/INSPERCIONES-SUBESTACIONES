@@ -1,0 +1,14 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_Opciones"
+            android:text="  √   (Buen estado y/o normal)  X (Para revisar)"  />
+        <TextView
+            style="@style/Lamata_Opciones"
+            android:text="  P   (Pendiente )   U   (Urgente)  N.A (No aplica)" />
+        </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaInstalacionesGenerales" style="@style/TablaModuloSaman">
+
+        <TableRow>
+            <TextView android:text="INSTALACIONES GENERALES" style="@style/TituloTablaModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupIluminacionIG" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioIluminacionIGOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioIluminacionIGRegular" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupAseoIG" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioAseoIGOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioAseoIGRegular" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Escaza" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Abundante" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Maleza" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupMaleza" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioMalezaEscaza" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioMalezaAbundante" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Regular" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Encerramiento" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupEncerramiento" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioEncerramientoOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioEncerramientoRegular" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Luminarias" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupLuminarias" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioLuminariasOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioLuminariasRegular" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" style="@style/TextoTablaModuloSaman" />
+            <TextView android:text="Óptimo" style="@style/TextoEncabezadoModuloSaman" />
+            <TextView android:text="Mal Est" style="@style/TextoEncabezadoModuloSaman" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tapas Cárcamos" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupTapasCarcamos" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioTapasCarcamosOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioTapasCarcamosMalEst" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Extintores" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupExtintores" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioExtintoresOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioExtintoresMalEst" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Ahuyentadores de avifauna" style="@style/TextoTablaModuloSaman" />
+            <RadioGroup android:id="@+id/radioGroupAhuyentadoresAvifauna" style="@style/RadioGroupModuloSaman.Horizontal">
+                <RadioButton android:id="@+id/radioAhuyentadoresAvifaunaOptimo" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+                <RadioButton android:id="@+id/radioAhuyentadoresAvifaunaMalEst" android:text="" style="@style/RadioButtonModuloSaman.Grid" />
+            </RadioGroup>
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesSaman" />
+    <EditText android:id="@+id/editObservaciones5" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesSaman" />
+
+</LinearLayout>
+

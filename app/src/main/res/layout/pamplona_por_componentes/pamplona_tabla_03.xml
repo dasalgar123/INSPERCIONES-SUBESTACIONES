@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- TRANSFORMADOR DE POTENCIA -->
+    <HorizontalScrollView style="@style/HorizontalScrollPamplona">
+
+        <TableLayout style="@style/TablaHorizontalPamplona">
+
+            <TableRow>
+                <TextView android:text="TRANSFORMADOR DE POTENCIA" style="@style/TextoTablaHorizontalPamplona.Bold" />
+                <TextView android:text="T° ACEITE" style="@style/TextoTablaHorizontalPamplona.Bold" />
+                <TextView android:text="T° DEVANADO" style="@style/TextoTablaHorizontalPamplona.Bold" />
+                <TextView android:text="Color de silica Gel" style="@style/TextoTablaHorizontalPamplona.Bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Trafo 34.5/13.8KV - 10/12.5 MVA - ABB" style="@style/TextoTablaHorizontalPamplona" />
+                <EditText android:id="@+id/etTempAceite" android:hint="°C" android:inputType="text" style="@style/CampoTablaHorizontalPamplona" />
+                <EditText android:id="@+id/etTempDevanado" android:hint="°C" android:inputType="text" style="@style/CampoTablaHorizontalPamplona" />
+                <EditText android:id="@+id/etSilicaGel" android:hint="Color" style="@style/CampoTablaHorizontalPamplona.Ancho120" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <!-- NIVEL DE ACEITE -->
+    <TableLayout android:stretchColumns="1,2,3,4" android:background="#FFFFFF" android:padding="8dp" style="@style/TablaPrincipalPamplona">
+
+        <TableRow style="@style/TableRowNivelAceitePamplona">
+            <TextView android:text="Nivel de aceite" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="Normal" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="Bajo" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+        </TableRow>
+
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+            <RadioGroup style="@style/RadioGroupNivelAceitePamplona">
+                <RadioButton android:id="@+id/radionivelaceitenormal" style="@style/RadioButtonNivelPamplona" />
+                <RadioButton android:id="@+id/radionivelaceitebajo" style="@style/RadioButtonNivelPamplona" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+        </TableRow>
+
+    </TableLayout>
+
+    <!-- CUBA -->
+    <TableLayout android:stretchColumns="1,2,3,4" android:background="#FFFFFF" android:padding="8dp" style="@style/TablaPrincipalPamplona">
+
+        <TableRow style="@style/TableRowNivelAceitePamplona">
+            <TextView android:text="Cuba" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="20°C" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="25°C" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="80°C" style="@style/TextoNivelAceitePamplona" />
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+        </TableRow>
+
+        <TableRow android:background="#F0F0F0">
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+            <RadioGroup android:id="@+id/radioGroupTemperaturaCuba" style="@style/RadioGroupNivelAceitePamplona">
+                <RadioButton android:id="@+id/radioCuba20" style="@style/RadioButtonNivelPamplona" />
+                <RadioButton android:id="@+id/radioCuba25" style="@style/RadioButtonNivelPamplona" />
+                <RadioButton android:id="@+id/radioCuba80" style="@style/RadioButtonNivelPamplona" />
+            </RadioGroup>
+            <TextView android:text="" style="@style/TextoNivelAceitePamplona" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:id="@+id/tablaTransformadorTU" style="@style/TablaFasesEscobal">
+
+        <TableRow>
+            <TextView android:text="TRANSFORMADOR DE TENSIÓN" style="@style/TituloFasesEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="34.5KV TU RC3-14" style="@style/SubtituloFasesEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaEscobal" />
+            <TextView android:text="Fase R" style="@style/EncabezadoTablaEscobal" />
+            <TextView android:text="Fase S" style="@style/EncabezadoTablaEscobal" />
+            <TextView android:text="Fase T" style="@style/EncabezadoTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoR" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoS" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerEstadoFisicoT" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionEntradaR" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionEntradaS" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionEntradaT" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionSalidaR" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionSalidaS" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionSalidaT" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta tierra" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConductoresR" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConductoresS" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConductoresT" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones puesta tierra" style="@style/TextoTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionesR" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionesS" style="@style/SpinnerTablaEscobal" />
+            <Spinner android:id="@+id/spinnerConexionesT" style="@style/SpinnerTablaEscobal" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

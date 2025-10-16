@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TableLayout android:padding="16dp" android:stretchColumns="1,2,3" style="@style/TablaPrincipalAyacucho">
+        <TableRow>
+            <TextView android:text="PRESION DE SF6 Y NUMERO DE MANIOBRAS" style="@style/TituloTablaPrincipalAyacucho" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="INTERRUPTOR" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="PRESION NOMINAL" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="PRESION LEIDA" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+            <TextView android:text="NUMERO MANIOBRAS" android:gravity="center" style="@style/LabelTablaAyacucho.Bold" />
+        </TableRow>
+        <TableRow>
+            <TextView android:text="I A11" style="@style/LabelTablaAyacucho" />
+            <TextView android:text="6.0 BARES" style="@style/LabelTablaAyacucho" />
+            <EditText android:id="@+id/editTextPresionLeida" android:hint="Ingrese presión" android:inputType="text" android:gravity="center" style="@style/CampoTextoAyacucho" />
+            <EditText android:id="@+id/editTextNumeroManiobras" android:hint="Ingrese número" android:inputType="number" android:gravity="center" style="@style/CampoTextoAyacucho" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

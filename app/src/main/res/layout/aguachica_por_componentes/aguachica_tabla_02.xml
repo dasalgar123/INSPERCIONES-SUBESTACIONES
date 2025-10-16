@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="PRESIÓN DE SF6 Y NÚMERO DE MANIOBRAS" android:layout_span="4" android:gravity="center" android:padding="8dp" style="@style/TituloSeccionAguachica" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:id="@+id/tablaPresionManiobras" android:stretchColumns="1,2,3" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="INTERRUPTOR" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="PRESIÓN NOMINAL" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="PRESIÓN LEÍDA" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="NÚMERO MANIOBRAS" android:gravity="center" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="IA1" style="@style/TextoTablaHorizontalAguachica" />
+                <EditText android:id="@+id/editTextPresionNominalIA1" style="@style/CampoTextoTablaAguachica.Center" />
+                <EditText android:id="@+id/editTextPresionLeidaIA1" style="@style/CampoTextoTablaAguachica.Center" />
+                <EditText android:id="@+id/editTextNumeroManiobrasIA1" style="@style/CampoTextoTablaAguachica.Center" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

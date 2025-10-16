@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="SECCIONADORES DE 13.8KV" style="@style/TituloSubseccionAtalaya" />
+
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*">
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="ESTADO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/EncabezadoTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/TextoTablaSimpleAtalaya" />
+            <Spinner android:id="@+id/spinner_estado_fisico_equipo_13_8" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexiones_entrada_13_8" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexionado_salida_13_8" android:textColor="#000000" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta a tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conductores_tierra_13_8" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta a tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexiones_tierra_13_8" android:textColor="#000000" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="PTS Y CTS DE 13.8KV" style="@style/TituloSubseccionAtalaya" />
+
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*">
+
+        <TableRow>
+            <TextView android:text="ELEMENTO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/EncabezadoTablaAtalaya" />
+            <TextView android:text="ESTADO" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/EncabezadoTablaAtalaya" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Estado Físico Equipo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_estado_fisico_equipo_13_8_2" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de entrada" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexiones_entrada_13_8_2" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexionado de salida" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexionado_salida_13_8_2" android:textColor="#000000" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conductores puesta a tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conductores_tierra_13_8_2" android:layout_width="0dp" android:layout_height="wrap_content" android:textColor="#000000" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Conexiones de puesta a tierra" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#000000" android:padding="8dp" />
+            <Spinner android:id="@+id/spinner_conexiones_tierra_13_8_2" android:textColor="#000000" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesAtalaya" />
+    <EditText android:id="@+id/editObservaciones4" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAtalaya" />
+
+</LinearLayout>
+

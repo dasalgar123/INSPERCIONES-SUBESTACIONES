@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?><androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="72dp"
+        tools:ignore="MissingConstraints">
+
+        <LinearLayout
+            android:id="@+id/contenedorFormulario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include layout="@layout/la_mata_tabla_encabezado" />
+            <include layout="@layout/la_mata_tabla01" />
+            <include layout="@layout/la_mata_tabla02" />
+            <include layout="@layout/la_mata_tabla03" />
+            <include layout="@layout/la_mata_tabla04" />
+            <include layout="@layout/la_mata_tabla05" />
+            <include layout="@layout/la_mata_tabla06" />
+            <include layout="@layout/la_mata_obs_tabla_nivel_345" />
+            <include layout="@layout/la_mata_tabla07" />
+            <include layout="@layout/la_mata_tabla08" />
+            <include layout="@layout/la_mata_tabla09" />
+            <include layout="@layout/la_mata_tabla10" />
+            <include layout="@layout/la_mata_tabla11" />
+            <include layout="@layout/la_mata_tabla12" />
+            <include layout="@layout/la_mata_tabla14" />
+            <include layout="@layout/la_mata_tabla15" />
+            <include layout="@layout/la_mata_tabla17" />
+            <include layout="@layout/la_mata_tabla18" />
+             <include layout="@layout/la_mata_camposfinal" />
+
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

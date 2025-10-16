@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="PRESIÓN DE SF6 \nY NÚMERO DE MANIOBRAS" style="@style/TituloSeccionTibu" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+
+        <TableLayout style="@style/TablaHorizontalTibu">
+
+            <TableRow>
+                <TextView android:text="INTERRUPTOR" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Presión Nominal" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Presión Leída" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Num. Maniobras" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="IL 480" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="6.0 BARES" android:padding="8dp" android:textColor="#000000" />
+                <EditText android:id="@+id/editPresionLeidaIL480" android:hint="Ej: 5.9 BARES" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editManiobrasIL480" android:hint="Ej: 20" android:inputType="number" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="IL 432" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="6.0 BARES" android:padding="8dp" android:textColor="#000000" />
+                <EditText android:id="@+id/editPresionLeidaIL432" android:hint="Ej: 6.1 BARES" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editManiobrasIL432" android:hint="Ej: 15" android:inputType="number" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="IT 442" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="6.0 BARES" android:padding="8dp" android:textColor="#000000" />
+                <EditText android:id="@+id/editPresionLeidaIT442" android:hint="Ej: 6.0 BARES" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editManiobrasIT442" android:hint="Ej: 12" android:inputType="number" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="IT 452" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="6.0 BARES" android:padding="8dp" android:textColor="#000000" />
+                <EditText android:id="@+id/editPresionLeidaIT452" android:hint="Ej: 5.8 BARES" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editManiobrasIT452" android:hint="Ej: 18" android:inputType="number" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones" style="@style/CampoObservacionesTibu" />
+
+</LinearLayout>
+

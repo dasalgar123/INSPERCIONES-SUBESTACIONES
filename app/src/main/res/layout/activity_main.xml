@@ -57,7 +57,10 @@
             android:hint="Digite el usuario"
             android:inputType="number"
             android:padding="10dp"
-            android:textColor="@android:color/black"
+            android:textColor="@color/textColorPrimary"
+            android:textColorHint="@color/colorHint"
+            android:textSize="16sp"
+            android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/textView4" />
@@ -88,7 +91,10 @@
                 android:hint="Digite la contraseña"
                 android:inputType="textPassword"
                 android:padding="10dp"
-                android:textColor="@android:color/black"
+                android:textColor="@color/textColorPrimary"
+                android:textColorHint="@color/colorHint"
+                android:textSize="16sp"
+                android:textStyle="bold"
                 android:layout_toStartOf="@id/ivTogglePassword"
                 android:layout_alignParentStart="true" />
 

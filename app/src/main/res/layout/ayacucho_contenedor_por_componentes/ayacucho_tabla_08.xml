@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 34.5KV" style="@style/TituloSeccionAyacucho" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollAyacucho">
+        <TableLayout android:stretchColumns="0,1" style="@style/TablaHorizontalAyacucho">
+            <TableRow>
+                <TextView android:text="TRANSFORMADOR" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+                <TextView android:text="34.5/13.8 KV;\n3 MVA;\nSIEMENS" android:gravity="center" style="@style/TextoTablaHorizontalAyacucho.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_conectores_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de alta" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bujes_alta_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bujes de baja" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bujes_baja_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro del aceite" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_termometro_aceite_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Termómetro devanado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_termometro_devanado_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cable de potencia" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_cable_potencia_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Breaker" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_breaker_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Bornera" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_bornera_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_cableado_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Iluminación" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_iluminacion_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_limpieza_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Mandos" style="@style/TextoTablaHorizontalAyacucho" />
+                <Spinner android:id="@+id/sp_mandos_34_5" style="@style/SpinnerAyacucho.Match" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAyacucho" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAyacucho" />
+
+</LinearLayout>
+

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="TRANSFORMADORES DE CORRIENTE, TENSION Y DPS 115 KV" style="@style/TituloSeccionTibu" />
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+        <TableLayout style="@style/TablaHorizontalTibu">
+
+            <TableRow>
+                <TextView android:text="DETALLE" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TI 452" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TI 432" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TI 480" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TI 442" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TU 480" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="TU 432" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="FP 432" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="FP 480" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Conectores" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerConectoresTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerConectoresFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Porcelana" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerPorcelanaTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPorcelanaFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Agrupamiento" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerAgrupamientoFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Limpieza" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerLimpiezaTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerLimpiezaFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Cableado" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerCableadoTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerCableadoFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Puesta a tierra" android:padding="8dp" android:textColor="#000000" android:textSize="14sp" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTI452" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTI432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTI480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTI442" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTU480" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraTU432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraFP432" style="@style/SpinnerTablaTibu" />
+                <Spinner android:id="@+id/spinnerPuestaTierraFP480" style="@style/SpinnerTablaTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+        <TableLayout style="@style/TablaHorizontalTibu">
+
+            <TableRow>
+                <TextView android:layout_span="4" android:text="CONT. DESC. DPS" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="CONT. DESC. DPS" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="FASE R" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="FASE S" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="FASE T" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="FP 432" style="@style/TextoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseR_FP432" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseS_FP432" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseT_FP432" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="FP 480" style="@style/TextoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseR_FP480" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseS_FP480" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editFaseT_FP480" android:hint="Texto" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones3" style="@style/CampoObservacionesTibu" />
+
+</LinearLayout>
+

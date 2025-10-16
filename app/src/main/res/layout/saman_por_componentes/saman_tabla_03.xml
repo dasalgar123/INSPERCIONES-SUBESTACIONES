@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/ContenedorTablaSaman">
+
+        <TextView android:text="TRANSFORMADORES DE TENSIÓN\n34.5 KV" style="@style/TituloTablaSaman" />
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="ELEMENTO" style="@style/LabelElementoSaman" />
+            <TextView android:text="ESTADO" style="@style/LabelEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Estado Físico Equipo" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_estado_fisico_equipo_2" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Conexiones de entrada" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_conexiones_entrada_2" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Conexionado de salida" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_conexionado_salida_2" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Conductores puesta a tierra" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_conductores_puesta_tierra_2" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/FilaTablaSaman">
+            <TextView android:text="Conexiones de puesta a tierra" style="@style/TextoElementoSaman" />
+            <Spinner android:id="@+id/spinner_conexiones_puesta_tierra_2" style="@style/SpinnerEstadoSaman" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesSaman" />
+    <EditText android:id="@+id/editObservaciones" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesSaman" />
+
+</LinearLayout>
+

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollEscobal">
+
+        <TableLayout android:id="@+id/tablaModuloCeldas" android:stretchColumns="*" android:padding="8dp" style="@style/TablaHorizontalEscobal">
+
+            <TableRow>
+                <TextView android:layout_span="2" android:text="MÓDULO CELDAS 13.8KV" style="@style/TituloTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:layout_span="2" android:gravity="center" android:padding="6dp" android:text="CELDA PRINCIPAL ESC_C60" android:textColor="#000000" android:textSize="14sp" android:textStyle="bold" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="ELEMENTO" style="@style/EncabezadoTablaEscobal" />
+                <TextView android:text="ESTADO" style="@style/EncabezadoTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Relés de protección" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerRelesproteccion" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Equipos de medida" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerEquiposmedia" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Mandos" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerMandos" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Señalizaciones" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerSeñalizaciones" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Borneras" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerBorneras" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Cableado" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerCableado" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Cables de potencia" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerCablepotencia" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Aisladores Cuchillas" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerAisladores" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Breaker" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerBreaker" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Iluminación celdas" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerIluminacionCeldas" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Resortes" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerResortes" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Ruidos" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerRuidos" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Pilotos" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerPilotos" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Limpieza" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerLimpieza" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Dps linea" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerDpsLinea" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="Conectores Cuchillas" style="@style/TextoTablaEscobal" />
+                <Spinner android:id="@+id/spinnerConectoresCuchillas" style="@style/SpinnerTablaEscobal" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="No. maniobras" style="@style/TextoTablaEscobal" />
+                <EditText android:id="@+id/editTextNoManiobras2" android:hint="" android:textColor="#000000" style="@style/EditTextTablaEscobal" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesEscobal" />
+    <EditText android:id="@+id/editObservaciones3" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesEscobal" />
+
+</LinearLayout>
+

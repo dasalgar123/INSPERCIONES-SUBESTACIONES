@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView android:text="NIVEL 34.5KV" style="@style/TituloSeccionZulia" />
+
+    <TableLayout style="@style/TablaPrincipalZulia">
+
+        <!-- Título principal -->
+        <TableRow>
+            <TextView android:text="RECONCONECTADOR DE ENTRADA 34.5 KV \nRC3-11" style="@style/TituloTablaZulia" />
+        </TableRow>
+
+        <!-- Encabezados -->
+        <TableRow>
+            <TextView android:text="ELEMENTO" style="@style/LabelTablaZulia.Peso2" />
+
+            <TextView android:text="ESTADO" style="@style/LabelTablaZulia" />
+        </TableRow>
+
+        <!-- Estado Físico Tanque -->
+        <TableRow>
+            <TextView android:text="Estado Físico Tanque" style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerEstadoTanque"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Estado Físico Gabinete -->
+        <TableRow>
+            <TextView android:text="Estado Físico Gabinete"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerEstadoGabinete"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Breakers -->
+        <TableRow>
+            <TextView android:text="Breakers"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerBreakers"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Display -->
+        <TableRow>
+            <TextView android:text="Display"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerDisplay"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Aseo gabinete -->
+        <TableRow>
+            <TextView android:text="Aseo gabinete"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerAseoGabinete"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Op. Remota -->
+        <TableRow>
+            <TextView android:text="Op. Remota"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerOpRemota"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Prueba de AC -->
+        <TableRow>
+            <TextView android:text="Prueba de AC"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerPruebaAC"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- Prueba de DC -->
+        <TableRow>
+            <TextView android:text="Prueba de DC"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <Spinner android:id="@+id/spinnerPruebaDC"
+ style="@style/SpinnerEstadoZulia" />
+        </TableRow>
+
+        <!-- No. maniobras -->
+        <TableRow>
+            <TextView android:text="No. maniobras"
+ style="@style/ElementoTablaZulia.Peso2" />
+
+            <EditText android:id="@+id/editTextNoManiobras" android:hint="Cantidad" style="@style/CampoTextoTablaZulia.Center" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
+

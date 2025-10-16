@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- MÓDULO DE SERVICIOS AUXILIARES -->
+    <TableLayout style="@style/TablaPrincipalPamplona">
+
+        <TableRow>
+            <TextView android:text="MÓDULO DE SERVICIOS AUXILIARES" style="@style/TituloTablaPamplona.Span3" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="" android:textSize="14sp" />
+            <TextView android:text="Óptimo" style="@style/TextoTablaHorizontalPamplona" />
+            <TextView android:text="Regular" style="@style/TextoTablaHorizontalPamplona" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Iluminación" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioIluminacionOptimoSA" />
+                <RadioButton android:id="@+id/radioIluminacionRegularSA" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Aseo" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioAseoOptimoSA" />
+                <RadioButton android:id="@+id/radioAseoRegularSA" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Trafo 150KVA" style="@style/ElementoTablaPamplona" />
+            <RadioGroup style="@style/RadioGroupPamplona">
+                <RadioButton android:id="@+id/radioTrafoOptimo" />
+                <RadioButton android:id="@+id/radioTrafoRegular" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Tensiones de salida" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editTensionSalida" android:hint="Tension de salida" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Voltaje medido" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editTVoltMedido" android:hint="Volt. medido" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Sensor para roedores" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editSensorRoedores" android:hint="Sensor para roedores" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="Corriente medida" style="@style/ElementoTablaPamplona" />
+            <EditText android:id="@+id/editCorrMedida" android:hint="Corr. medida" style="@style/CampoTextoTablaPamplona.Center" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView android:text="OBSERVACIONES" style="@style/LabelObservacionesPamplona" />
+    <EditText android:id="@+id/editObservaciones7" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesPamplona" />
+
+</LinearLayout>
+

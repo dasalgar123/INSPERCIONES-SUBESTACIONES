@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollTibu">
+        <TableLayout style="@style/TablaHorizontalTibu">
+
+            <TableRow>
+                <TextView android:text="Transformador" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Aceite" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="AT" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="BT" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Color Silica Gel Trafo" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Color Silica Gel Comm." style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="Posición" style="@style/TextoTablaHorizontalTibu" />
+                <TextView android:text="No. Maniobras" style="@style/TextoTablaHorizontalTibu" />
+            </TableRow>
+
+            <TableRow>
+                <TextView android:text="115/13.8 KV; 32 MVA; ABB" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+                <EditText android:id="@+id/editAceiteT1" android:hint="Ej: 65°C" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editATT1" android:hint="Ej: 70°C" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editBTT1" android:hint="Ej: 55°C" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editSilicaTrafoT1" android:hint="Ej: Azul" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editSilicaCommT1" android:hint="Ej: Rosa" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editPosicionT1" android:hint="Ej: 3" style="@style/CampoTablaHorizontalTibu" />
+                <EditText android:id="@+id/editManiobrasT1" android:hint="Ej: 25" android:inputType="number" style="@style/CampoTablaHorizontalTibu" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TableLayout style="@style/TablaPadding8Tibu">
+
+        <TableRow>
+            <TextView android:layout_span="2" android:text="Cont. Descargas" style="@style/TituloTablaSpanTibu" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE R" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <EditText android:id="@+id/editContDescFaseR" android:hint="Ingrese valor" android:inputType="text" android:textColor="#000000" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE S" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <EditText android:id="@+id/editContDescFaseS" android:hint="Ingrese valor" android:inputType="text" android:textColor="#000000" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="FASE T" android:padding="8dp" android:textColor="#000000" android:textStyle="bold" />
+            <EditText android:id="@+id/editContDescFaseT" android:hint="Ingrese valor" android:inputType="text" android:textColor="#000000" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4">
+
+        <TableRow style="@style/TableRowNivelAceiteTibu">
+            <TextView android:text="Cuba" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="20°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="25°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="80°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow style="@style/TableRowBackgroundTibu">
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+            <RadioGroup style="@style/RadioGroupNivelAceiteTibu">
+                <RadioButton android:id="@+id/radioCuba20" style="@style/RadioButtonNivelTibu" />
+                <RadioButton android:id="@+id/radioCuba25" style="@style/RadioButtonNivelTibu" />
+                <RadioButton android:id="@+id/radioCuba80" style="@style/RadioButtonNivelTibu" />
+            </RadioGroup>
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#FFFFFF" android:padding="8dp" android:stretchColumns="1,2,3,4">
+
+        <TableRow style="@style/TableRowNivelAceiteTibu">
+            <TextView android:text="OLTC" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="20°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="25°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="80°C" style="@style/TextoNivelAceiteTibu" />
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+        <TableRow style="@style/TableRowBackgroundTibu">
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+            <RadioGroup style="@style/RadioGroupNivelAceiteTibu">
+                <RadioButton android:id="@+id/radioOLTC20" style="@style/RadioButtonNivelTibu" />
+                <RadioButton android:id="@+id/radioOLTC25" style="@style/RadioButtonNivelTibu" />
+                <RadioButton android:id="@+id/radioOLTC80" style="@style/RadioButtonNivelTibu" />
+            </RadioGroup>
+            <TextView android:text="" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:padding="8dp" />
+        </TableRow>
+
+    </TableLayout>
+
+    <TextView style="@style/LabelObservacionesTibu" />
+    <EditText android:id="@+id/editObservaciones4" style="@style/CampoObservacionesTibu" />
+
+</LinearLayout>
+

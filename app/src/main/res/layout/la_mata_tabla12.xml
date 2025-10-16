@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO 12 --- TEMPERATURASs"
+            android:gravity="center"
+            android:textStyle="bold"/>
+
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2">
+
+            <!-- Fila de Encabezados -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="FASES" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="AT" />
+
+
+            </TableRow>
+
+            <!-- Fila 1: Tanque Reconectador -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="Aceite" />
+                <Spinner
+                    android:id="@+id/sp_AM47_Aceite"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+            </TableRow>
+
+            <!-- Fila 2: Conectores y bujes de entrada -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="AT" />
+                <!-- CORREGIDO: ID a camelCase -->
+                <Spinner
+                    android:id="@+id/sp_AR47_AT"/>
+            </TableRow>
+            <!-- Fila 3: Conectores y bujes de salida -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="BT" />
+                <Spinner
+                    android:id="@+id/sp_AW47_BT"/>
+
+            </TableRow>
+
+
+        </TableLayout>
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

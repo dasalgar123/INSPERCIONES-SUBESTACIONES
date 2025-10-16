@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <HorizontalScrollView style="@style/HorizontalScrollAguachica">
+        <TableLayout android:stretchColumns="1,2" style="@style/TablaHorizontalAguachica">
+            <TableRow>
+                <TextView android:text="SECCIONADORES" android:layout_span="3" android:gravity="center" style="@style/TituloSeccionAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Elemento" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="S201" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+                <TextView android:text="S301" android:gravity="start" style="@style/TextoTablaHorizontalAguachica.Bold" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Contactos" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerContactosS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerContactosS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Conectores" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerConectoresS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Porcelana" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerPorcelanaS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Mecanismo" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerMecanismoS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerMecanismoS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Accionamiento" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerAccionamientoS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerAccionamientoS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Gab. de Control" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerGabineteS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerGabineteS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Aisladores" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerAisladoresS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerAisladoresS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+            <TableRow>
+                <TextView android:text="Puesta a tierra" style="@style/TextoTablaHorizontalAguachica" />
+                <Spinner android:id="@+id/spinnerTierraS201" style="@style/SpinnerAguachica" />
+                <Spinner android:id="@+id/spinnerTierraS301" style="@style/SpinnerAguachica" />
+            </TableRow>
+        </TableLayout>
+    </HorizontalScrollView>
+
+    <TextView style="@style/LabelObservacionesAguachica" />
+    <EditText android:id="@+id/editObservaciones2" android:hint="Escriba sus observaciones aquí..." style="@style/CampoObservacionesAguachica" />
+
+</LinearLayout>
+

@@ -390,15 +390,6 @@
                         android:gravity="center"
                         android:padding="8dp" />
 
-                    <EditText
-                        android:id="@+id/etPosicionConmutador"
-                        android:layout_width="0dp"
-                        android:layout_weight="1"
-                        android:background="@android:drawable/edit_text"
-                        android:gravity="center"
-                        android:hint="Ingrese la posicion"
-                        android:padding="8dp"
-                         />
                 </TableRow>
             </TableLayout>
 
@@ -3353,6 +3344,15 @@
                 android:layout_marginBottom="32dp"
                 android:text="GUARDAR"
                 />
+
+            <EditText
+                android:id="@+id/etPosicionConmutador"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:background="@android:drawable/edit_text"
+                android:gravity="center"
+                android:hint="Ingrese la posicion"
+                android:padding="8dp" />
         </LinearLayout>
     </ScrollView>
 </androidx.constraintlayout.widget.ConstraintLayout>

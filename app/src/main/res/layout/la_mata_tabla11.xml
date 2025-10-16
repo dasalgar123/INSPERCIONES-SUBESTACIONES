@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Lamata_CardViewStyle">
+
+    <LinearLayout style="@style/Lamata_ContenedorVertical">
+
+        <TextView
+            style="@style/Lamata_TituloSeccionObservaciones"
+            android:text="MODULO 11 --- Contador de descargas"
+            android:gravity="center"
+            android:textStyle="bold"/>
+        <include layout="@layout/la_mata_mensaje_opciones"/>
+
+        <TableLayout
+            style="@style/Lamata_TablaPrincipal"
+            android:stretchColumns="1,2">
+
+            <!-- Fila de Encabezados -->
+            <TableRow>
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="FASES" />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="PRIM." />
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoFase"
+                    android:text="SECUND." />
+
+            </TableRow>
+
+            <!-- Fila 1: Tanque Reconectador -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="FASE R" />
+                <Spinner
+                    android:id="@+id/sp_AR41_FASER"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_AW41_FASER"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+
+            </TableRow>
+
+            <!-- Fila 2: Conectores y bujes de entrada -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="FASE S" />
+                <!-- CORREGIDO: ID a camelCase -->
+                <Spinner
+                    android:id="@+id/sp_AR42_FASES"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+                <Spinner
+                    android:id="@+id/sp_AW42_FASES"
+                    style="@style/Lamata_SpinnerFilaTabla" />
+            </TableRow>
+
+            <!-- Fila 3: Conectores y bujes de salida -->
+            <TableRow android:layout_marginTop="4dp">
+                <TextView
+                    style="@style/Lamata_CeldaEncabezadoElemento"
+                    android:text="FASE T" />
+                <Spinner
+                    android:id="@+id/sp_AR43_FASET"/>
+                <Spinner
+                    android:id="@+id/sp_AW43_FASET"/>
+            </TableRow>
+
+
+        </TableLayout>
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
